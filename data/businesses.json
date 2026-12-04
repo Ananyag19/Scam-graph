@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Noida Logistics Solutions Pvt Ltd",
+    "cin": "U63000UP2018PTC100001",
+    "gstin": "09AAACN1001A1Z5",
+    "sebi_reg": null,
+    "status": "Active",
+    "official_domain": "noidalogistics-up.example",
+    "official_upi": "noidalogistics.up@fakeupi",
+    "notes": "Active logistics company registered in Uttar Pradesh (same-name pair 1 of 2)."
+  },
+  {
+    "name": "Noida Logistics Solutions Pvt Ltd",
+    "cin": "U63000MH2019PTC200002",
+    "gstin": "27AAACN2002B1Z8",
+    "sebi_reg": null,
+    "status": "Active",
+    "official_domain": "noidalogistics-mh.example",
+    "official_upi": "noidalogistics.mh@fakeupi",
+    "notes": "Active freight forwarding company registered in Maharashtra (same-name pair 2 of 2, distinct CIN/GSTIN)."
+  },
+  {
+    "name": "Zenith Capital Advisory Ltd",
+    "cin": "U67190MH2015PLC300003",
+    "gstin": "27AAACZ3003C1Z1",
+    "sebi_reg": "INA000099991",
+    "status": "Active",
+    "official_domain": "zenithcapital.example",
+    "official_upi": "zenith.official@fakeupi",
+    "notes": "SEBI-registered investment adviser; actively impersonated by CAMP-03 via zenith-vip-tips.example and zenith.vip@fakeupi."
+  },
+  {
+    "name": "QuickRupee Finserv Pvt Ltd",
+    "cin": "U65999DL2016PTC400004",
+    "gstin": "07AAACQ4004D1Z2",
+    "sebi_reg": null,
+    "status": "Closed",
+    "official_domain": null,
+    "official_upi": null,
+    "notes": "Struck off / closed company on MCA registry; name and old branding abused by CAMP-04 loan app operators."
+  },
+  {
+    "name": "Bharat Express KYC Desk",
+    "cin": null,
+    "gstin": null,
+    "sebi_reg": null,
+    "status": "Not Found",
+    "official_domain": null,
+    "official_upi": null,
+    "notes": "Unregistered fake entity name used in CAMP-02 courier KYC update lures; no MCA, GST, or SEBI record exists."
+  },
+  {
+    "name": "Kaveri Agro Exports Pvt Ltd",
+    "cin": "U51219KA2017PTC500005",
+    "gstin": "29AAACK5005E1Z4",
+    "sebi_reg": null,
+    "status": "Active",
+    "official_domain": "kaveriagro.example",
+    "official_upi": "kaveri.exports@fakeupi",
+    "notes": "Legitimate agricultural commodities exporter in Karnataka."
+  },
+  {
+    "name": "Deccan Cloud Systems Pvt Ltd",
+    "cin": "U72900TS2020PTC500006",
+    "gstin": "36AAACD5006F1Z7",
+    "sebi_reg": null,
+    "status": "Active",
+    "official_domain": "deccancloud.example",
+    "official_upi": "deccan.billing@fakeupi",
+    "notes": "Legitimate B2B SaaS and managed hosting provider in Telangana."
+  },
+  {
+    "name": "Sahyadri Precision Tools Ltd",
+    "cin": "U28999MH2014PLC500007",
+    "gstin": "27AAACS5007G1Z9",
+    "sebi_reg": null,
+    "status": "Active",
+    "official_domain": "sahyadritools.example",
+    "official_upi": "sahyadri.sales@fakeupi",
+    "notes": "Legitimate industrial tooling manufacturer in Pune."
+  },
+  {
+    "name": "Vindhya Textile Mills Pvt Ltd",
+    "cin": "U17111MP2016PTC500008",
+    "gstin": "23AAACV5008H1Z3",
+    "sebi_reg": null,
+    "status": "Active",
+    "official_domain": "vindhyatextiles.example",
+    "official_upi": "vindhya.orders@fakeupi",
+    "notes": "Legitimate cotton and technical textile mill in Madhya Pradesh."
+  },
+  {
+    "name": "Gomti MedTech Diagnostics Pvt Ltd",
+    "cin": "U85195UP2021PTC500009",
+    "gstin": "09AAACG5009J1Z6",
+    "sebi_reg": null,
+    "status": "Active",
+    "official_domain": "gomtimedtech.example",
+    "official_upi": "gomti.labs@fakeupi",
+    "notes": "Legitimate clinical diagnostics equipment supplier in Lucknow."
+  },
+  {
+    "name": "Malabar Spice Trading Co Pvt Ltd",
+    "cin": "U51226KL2018PTC500010",
+    "gstin": "32AAACM5010K1Z1",
+    "sebi_reg": null,
+    "status": "Active",
+    "official_domain": "malabarspices.example",
+    "official_upi": "malabar.trade@fakeupi",
+    "notes": "Legitimate wholesale spice merchant in Kochi."
+  },
+  {
+    "name": "Aravalli Clean Energy Pvt Ltd",
+    "cin": "U40106RJ2019PTC500011",
+    "gstin": "08AAACA5011L1Z8",
+    "sebi_reg": null,
+    "status": "Active",
+    "official_domain": "aravallienergy.example",
+    "official_upi": "aravalli.power@fakeupi",
+    "notes": "Legitimate rooftop solar EPC contractor in Rajasthan."
+  }
+]
