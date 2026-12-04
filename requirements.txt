@@ -1,0 +1,5 @@
+networkx
+streamlit
+pyvis
+fpdf2
+pydantic
