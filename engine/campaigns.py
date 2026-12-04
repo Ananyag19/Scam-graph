@@ -4,10 +4,13 @@ from __future__ import annotations
 
 from collections import Counter
 import json
-from pathlib import Path
 from typing import Any
 
 import networkx as nx
+
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from engine.pivot import _load_graph
 
