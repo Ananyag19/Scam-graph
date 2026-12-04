@@ -1,0 +1,6309 @@
+[
+  {
+    "source": "dom-0001",
+    "target": "ip-0033",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-01 server"
+  },
+  {
+    "source": "dom-0001",
+    "target": "ip-0034",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-01 IP block"
+  },
+  {
+    "source": "dom-0002",
+    "target": "ip-0034",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-01 server"
+  },
+  {
+    "source": "dom-0003",
+    "target": "ip-0035",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-01 server"
+  },
+  {
+    "source": "dom-0004",
+    "target": "ip-0036",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-01 server"
+  },
+  {
+    "source": "dom-0004",
+    "target": "ip-0037",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-01 IP block"
+  },
+  {
+    "source": "dom-0005",
+    "target": "ip-0037",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-01 server"
+  },
+  {
+    "source": "dom-0006",
+    "target": "ip-0038",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-01 server"
+  },
+  {
+    "source": "dom-0007",
+    "target": "ip-0039",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-01 server"
+  },
+  {
+    "source": "dom-0007",
+    "target": "ip-0040",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-01 IP block"
+  },
+  {
+    "source": "dom-0008",
+    "target": "ip-0040",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-01 server"
+  },
+  {
+    "source": "dom-0009",
+    "target": "ip-0033",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-01 server"
+  },
+  {
+    "source": "dom-0010",
+    "target": "ip-0034",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-01 server"
+  },
+  {
+    "source": "dom-0010",
+    "target": "ip-0035",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-01 IP block"
+  },
+  {
+    "source": "dom-0011",
+    "target": "ip-0035",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-01 server"
+  },
+  {
+    "source": "dom-0012",
+    "target": "ip-0036",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-01 server"
+  },
+  {
+    "source": "dom-0013",
+    "target": "ip-0037",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-01 server"
+  },
+  {
+    "source": "dom-0013",
+    "target": "ip-0038",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-01 IP block"
+  },
+  {
+    "source": "dom-0014",
+    "target": "ip-0038",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-01 server"
+  },
+  {
+    "source": "dom-0015",
+    "target": "ip-0039",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-01 server"
+  },
+  {
+    "source": "dom-0016",
+    "target": "ip-0040",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-01 server"
+  },
+  {
+    "source": "dom-0016",
+    "target": "ip-0033",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-01 IP block"
+  },
+  {
+    "source": "dom-0017",
+    "target": "ip-0033",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-01 server"
+  },
+  {
+    "source": "dom-0018",
+    "target": "ip-0034",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-01 server"
+  },
+  {
+    "source": "dom-0019",
+    "target": "ip-0035",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-01 server"
+  },
+  {
+    "source": "dom-0019",
+    "target": "ip-0036",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-01 IP block"
+  },
+  {
+    "source": "dom-0020",
+    "target": "ip-0036",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-01 server"
+  },
+  {
+    "source": "dom-0021",
+    "target": "ip-0037",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-01 server"
+  },
+  {
+    "source": "dom-0022",
+    "target": "ip-0038",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-01 server"
+  },
+  {
+    "source": "dom-0022",
+    "target": "ip-0039",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-01 IP block"
+  },
+  {
+    "source": "dom-0023",
+    "target": "ip-0039",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-01 server"
+  },
+  {
+    "source": "dom-0024",
+    "target": "ip-0040",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-01 server"
+  },
+  {
+    "source": "dom-0025",
+    "target": "ip-0033",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-01 server"
+  },
+  {
+    "source": "dom-0025",
+    "target": "ip-0034",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-01 IP block"
+  },
+  {
+    "source": "dom-0026",
+    "target": "ip-0034",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-01 server"
+  },
+  {
+    "source": "dom-0027",
+    "target": "ip-0035",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-01 server"
+  },
+  {
+    "source": "dom-0028",
+    "target": "ip-0036",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-01 server"
+  },
+  {
+    "source": "dom-0028",
+    "target": "ip-0037",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-01 IP block"
+  },
+  {
+    "source": "dom-0029",
+    "target": "ip-0037",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-01 server"
+  },
+  {
+    "source": "dom-0030",
+    "target": "ip-0038",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-01 server"
+  },
+  {
+    "source": "dom-0031",
+    "target": "ip-0039",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-01 server"
+  },
+  {
+    "source": "dom-0031",
+    "target": "ip-0040",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-01 IP block"
+  },
+  {
+    "source": "dom-0032",
+    "target": "ip-0040",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-01 server"
+  },
+  {
+    "source": "dom-0001",
+    "target": "cert-0069",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-01)"
+  },
+  {
+    "source": "dom-0002",
+    "target": "cert-0070",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-01)"
+  },
+  {
+    "source": "dom-0003",
+    "target": "cert-0071",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-01)"
+  },
+  {
+    "source": "dom-0004",
+    "target": "cert-0072",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-01)"
+  },
+  {
+    "source": "dom-0005",
+    "target": "cert-0073",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-01)"
+  },
+  {
+    "source": "dom-0006",
+    "target": "cert-0074",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-01)"
+  },
+  {
+    "source": "dom-0007",
+    "target": "cert-0069",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-01)"
+  },
+  {
+    "source": "dom-0008",
+    "target": "cert-0070",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-01)"
+  },
+  {
+    "source": "dom-0009",
+    "target": "cert-0071",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-01)"
+  },
+  {
+    "source": "dom-0010",
+    "target": "cert-0072",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-01)"
+  },
+  {
+    "source": "dom-0011",
+    "target": "cert-0073",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-01)"
+  },
+  {
+    "source": "dom-0012",
+    "target": "cert-0074",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-01)"
+  },
+  {
+    "source": "dom-0013",
+    "target": "cert-0069",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-01)"
+  },
+  {
+    "source": "dom-0014",
+    "target": "cert-0070",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-01)"
+  },
+  {
+    "source": "dom-0015",
+    "target": "cert-0071",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-01)"
+  },
+  {
+    "source": "dom-0016",
+    "target": "cert-0072",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-01)"
+  },
+  {
+    "source": "dom-0017",
+    "target": "cert-0073",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-01)"
+  },
+  {
+    "source": "dom-0018",
+    "target": "cert-0074",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-01)"
+  },
+  {
+    "source": "dom-0019",
+    "target": "cert-0069",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-01)"
+  },
+  {
+    "source": "dom-0020",
+    "target": "cert-0070",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-01)"
+  },
+  {
+    "source": "dom-0021",
+    "target": "cert-0071",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-01)"
+  },
+  {
+    "source": "dom-0022",
+    "target": "cert-0072",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-01)"
+  },
+  {
+    "source": "dom-0023",
+    "target": "cert-0073",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-01)"
+  },
+  {
+    "source": "dom-0024",
+    "target": "cert-0074",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-01)"
+  },
+  {
+    "source": "dom-0025",
+    "target": "cert-0069",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-01)"
+  },
+  {
+    "source": "dom-0026",
+    "target": "cert-0070",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-01)"
+  },
+  {
+    "source": "dom-0027",
+    "target": "cert-0071",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-01)"
+  },
+  {
+    "source": "dom-0028",
+    "target": "cert-0072",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-01)"
+  },
+  {
+    "source": "dom-0029",
+    "target": "cert-0073",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-01)"
+  },
+  {
+    "source": "dom-0030",
+    "target": "cert-0074",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-01)"
+  },
+  {
+    "source": "dom-0031",
+    "target": "cert-0069",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-01)"
+  },
+  {
+    "source": "dom-0032",
+    "target": "cert-0070",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-01)"
+  },
+  {
+    "source": "dom-0001",
+    "target": "upi-0041",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for challan.desk01@fakeupi"
+  },
+  {
+    "source": "dom-0002",
+    "target": "upi-0042",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for challan.desk02@fakeupi"
+  },
+  {
+    "source": "dom-0003",
+    "target": "upi-0043",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for challan.desk03@fakeupi"
+  },
+  {
+    "source": "dom-0004",
+    "target": "upi-0044",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for challan.desk04@fakeupi"
+  },
+  {
+    "source": "dom-0005",
+    "target": "upi-0045",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for challan.desk05@fakeupi"
+  },
+  {
+    "source": "dom-0006",
+    "target": "upi-0046",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for challan.desk06@fakeupi"
+  },
+  {
+    "source": "dom-0007",
+    "target": "upi-0047",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for challan.desk07@fakeupi"
+  },
+  {
+    "source": "dom-0008",
+    "target": "upi-0048",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for challan.desk08@fakeupi"
+  },
+  {
+    "source": "dom-0009",
+    "target": "upi-0049",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for challan.desk09@fakeupi"
+  },
+  {
+    "source": "dom-0010",
+    "target": "upi-0050",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for challan.desk10@fakeupi"
+  },
+  {
+    "source": "dom-0011",
+    "target": "upi-0051",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for challan.desk11@fakeupi"
+  },
+  {
+    "source": "dom-0012",
+    "target": "upi-0052",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for challan.desk12@fakeupi"
+  },
+  {
+    "source": "dom-0013",
+    "target": "upi-0053",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for challan.desk13@fakeupi"
+  },
+  {
+    "source": "dom-0014",
+    "target": "upi-0054",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for challan.desk14@fakeupi"
+  },
+  {
+    "source": "dom-0015",
+    "target": "upi-0041",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for challan.desk01@fakeupi"
+  },
+  {
+    "source": "dom-0016",
+    "target": "upi-0042",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for challan.desk02@fakeupi"
+  },
+  {
+    "source": "dom-0017",
+    "target": "upi-0043",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for challan.desk03@fakeupi"
+  },
+  {
+    "source": "dom-0018",
+    "target": "upi-0044",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for challan.desk04@fakeupi"
+  },
+  {
+    "source": "dom-0019",
+    "target": "upi-0045",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for challan.desk05@fakeupi"
+  },
+  {
+    "source": "dom-0020",
+    "target": "upi-0046",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for challan.desk06@fakeupi"
+  },
+  {
+    "source": "dom-0021",
+    "target": "upi-0047",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for challan.desk07@fakeupi"
+  },
+  {
+    "source": "dom-0022",
+    "target": "upi-0048",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for challan.desk08@fakeupi"
+  },
+  {
+    "source": "dom-0023",
+    "target": "upi-0049",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for challan.desk09@fakeupi"
+  },
+  {
+    "source": "dom-0024",
+    "target": "upi-0050",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for challan.desk10@fakeupi"
+  },
+  {
+    "source": "dom-0025",
+    "target": "upi-0051",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for challan.desk11@fakeupi"
+  },
+  {
+    "source": "dom-0026",
+    "target": "upi-0052",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for challan.desk12@fakeupi"
+  },
+  {
+    "source": "dom-0027",
+    "target": "upi-0053",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for challan.desk13@fakeupi"
+  },
+  {
+    "source": "dom-0028",
+    "target": "upi-0054",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for challan.desk14@fakeupi"
+  },
+  {
+    "source": "dom-0029",
+    "target": "upi-0041",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for challan.desk01@fakeupi"
+  },
+  {
+    "source": "dom-0030",
+    "target": "upi-0042",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for challan.desk02@fakeupi"
+  },
+  {
+    "source": "dom-0031",
+    "target": "upi-0043",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for challan.desk03@fakeupi"
+  },
+  {
+    "source": "dom-0032",
+    "target": "upi-0044",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for challan.desk04@fakeupi"
+  },
+  {
+    "source": "dom-0002",
+    "target": "upi-0041",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-01 payment API response"
+  },
+  {
+    "source": "dom-0004",
+    "target": "upi-0042",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-01 payment API response"
+  },
+  {
+    "source": "dom-0006",
+    "target": "upi-0043",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-01 payment API response"
+  },
+  {
+    "source": "dom-0008",
+    "target": "upi-0044",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-01 payment API response"
+  },
+  {
+    "source": "dom-0010",
+    "target": "upi-0045",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-01 payment API response"
+  },
+  {
+    "source": "dom-0012",
+    "target": "upi-0046",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-01 payment API response"
+  },
+  {
+    "source": "dom-0014",
+    "target": "upi-0047",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-01 payment API response"
+  },
+  {
+    "source": "dom-0016",
+    "target": "upi-0048",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-01 payment API response"
+  },
+  {
+    "source": "dom-0018",
+    "target": "upi-0049",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-01 payment API response"
+  },
+  {
+    "source": "dom-0020",
+    "target": "upi-0050",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-01 payment API response"
+  },
+  {
+    "source": "dom-0022",
+    "target": "upi-0051",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-01 payment API response"
+  },
+  {
+    "source": "dom-0024",
+    "target": "upi-0052",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-01 payment API response"
+  },
+  {
+    "source": "dom-0026",
+    "target": "upi-0053",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-01 payment API response"
+  },
+  {
+    "source": "dom-0001",
+    "target": "ph-0055",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-01 lure page"
+  },
+  {
+    "source": "dom-0015",
+    "target": "ph-0055",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-01 operator phone"
+  },
+  {
+    "source": "dom-0002",
+    "target": "ph-0056",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-01 lure page"
+  },
+  {
+    "source": "dom-0016",
+    "target": "ph-0056",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-01 operator phone"
+  },
+  {
+    "source": "dom-0003",
+    "target": "ph-0057",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-01 lure page"
+  },
+  {
+    "source": "dom-0017",
+    "target": "ph-0057",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-01 operator phone"
+  },
+  {
+    "source": "dom-0004",
+    "target": "ph-0058",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-01 lure page"
+  },
+  {
+    "source": "dom-0018",
+    "target": "ph-0058",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-01 operator phone"
+  },
+  {
+    "source": "dom-0005",
+    "target": "ph-0059",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-01 lure page"
+  },
+  {
+    "source": "dom-0019",
+    "target": "ph-0059",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-01 operator phone"
+  },
+  {
+    "source": "dom-0006",
+    "target": "ph-0060",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-01 lure page"
+  },
+  {
+    "source": "dom-0020",
+    "target": "ph-0060",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-01 operator phone"
+  },
+  {
+    "source": "dom-0007",
+    "target": "ph-0061",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-01 lure page"
+  },
+  {
+    "source": "dom-0021",
+    "target": "ph-0061",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-01 operator phone"
+  },
+  {
+    "source": "dom-0008",
+    "target": "ph-0062",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-01 lure page"
+  },
+  {
+    "source": "dom-0022",
+    "target": "ph-0062",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-01 operator phone"
+  },
+  {
+    "source": "dom-0009",
+    "target": "ph-0063",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-01 lure page"
+  },
+  {
+    "source": "dom-0023",
+    "target": "ph-0063",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-01 operator phone"
+  },
+  {
+    "source": "dom-0010",
+    "target": "ph-0064",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-01 lure page"
+  },
+  {
+    "source": "dom-0024",
+    "target": "ph-0064",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-01 operator phone"
+  },
+  {
+    "source": "dom-0011",
+    "target": "ph-0065",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-01 lure page"
+  },
+  {
+    "source": "dom-0025",
+    "target": "ph-0065",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-01 operator phone"
+  },
+  {
+    "source": "dom-0012",
+    "target": "ph-0066",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-01 lure page"
+  },
+  {
+    "source": "dom-0026",
+    "target": "ph-0066",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-01 operator phone"
+  },
+  {
+    "source": "dom-0013",
+    "target": "ph-0067",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-01 lure page"
+  },
+  {
+    "source": "dom-0027",
+    "target": "ph-0067",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-01 operator phone"
+  },
+  {
+    "source": "dom-0014",
+    "target": "ph-0068",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-01 lure page"
+  },
+  {
+    "source": "dom-0028",
+    "target": "ph-0068",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-01 operator phone"
+  },
+  {
+    "source": "dom-0001",
+    "target": "ana-0079",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-01 domains"
+  },
+  {
+    "source": "dom-0002",
+    "target": "ana-0080",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-01 domains"
+  },
+  {
+    "source": "dom-0003",
+    "target": "ana-0081",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-01 domains"
+  },
+  {
+    "source": "dom-0004",
+    "target": "ana-0082",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-01 domains"
+  },
+  {
+    "source": "dom-0005",
+    "target": "ana-0079",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-01 domains"
+  },
+  {
+    "source": "dom-0006",
+    "target": "ana-0080",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-01 domains"
+  },
+  {
+    "source": "dom-0007",
+    "target": "ana-0081",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-01 domains"
+  },
+  {
+    "source": "dom-0008",
+    "target": "ana-0082",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-01 domains"
+  },
+  {
+    "source": "dom-0009",
+    "target": "ana-0079",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-01 domains"
+  },
+  {
+    "source": "dom-0010",
+    "target": "ana-0080",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-01 domains"
+  },
+  {
+    "source": "dom-0011",
+    "target": "ana-0081",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-01 domains"
+  },
+  {
+    "source": "dom-0012",
+    "target": "ana-0082",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-01 domains"
+  },
+  {
+    "source": "dom-0013",
+    "target": "ana-0079",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-01 domains"
+  },
+  {
+    "source": "dom-0014",
+    "target": "ana-0080",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-01 domains"
+  },
+  {
+    "source": "dom-0015",
+    "target": "ana-0081",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-01 domains"
+  },
+  {
+    "source": "dom-0016",
+    "target": "ana-0082",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-01 domains"
+  },
+  {
+    "source": "dom-0017",
+    "target": "ana-0079",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-01 domains"
+  },
+  {
+    "source": "dom-0018",
+    "target": "ana-0080",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-01 domains"
+  },
+  {
+    "source": "dom-0019",
+    "target": "ana-0081",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-01 domains"
+  },
+  {
+    "source": "dom-0020",
+    "target": "ana-0082",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-01 domains"
+  },
+  {
+    "source": "dom-0001",
+    "target": "kit-0075",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-01 custom kit"
+  },
+  {
+    "source": "dom-0002",
+    "target": "kit-0076",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-01 custom kit"
+  },
+  {
+    "source": "dom-0003",
+    "target": "kit-0077",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-01 custom kit"
+  },
+  {
+    "source": "dom-0004",
+    "target": "kit-0078",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-01 custom kit"
+  },
+  {
+    "source": "dom-0005",
+    "target": "kit-0075",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-01 custom kit"
+  },
+  {
+    "source": "dom-0006",
+    "target": "kit-0076",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-01 custom kit"
+  },
+  {
+    "source": "dom-0007",
+    "target": "kit-0077",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-01 custom kit"
+  },
+  {
+    "source": "dom-0008",
+    "target": "kit-0078",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-01 custom kit"
+  },
+  {
+    "source": "dom-0009",
+    "target": "kit-0075",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-01 custom kit"
+  },
+  {
+    "source": "dom-0010",
+    "target": "kit-0076",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-01 custom kit"
+  },
+  {
+    "source": "dom-0011",
+    "target": "kit-0077",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-01 custom kit"
+  },
+  {
+    "source": "dom-0012",
+    "target": "kit-0078",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-01 custom kit"
+  },
+  {
+    "source": "dom-0013",
+    "target": "kit-0075",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-01 custom kit"
+  },
+  {
+    "source": "dom-0014",
+    "target": "kit-0076",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-01 custom kit"
+  },
+  {
+    "source": "dom-0015",
+    "target": "kit-0077",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-01 custom kit"
+  },
+  {
+    "source": "dom-0016",
+    "target": "kit-0078",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-01 custom kit"
+  },
+  {
+    "source": "dom-0017",
+    "target": "kit-0075",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-01 custom kit"
+  },
+  {
+    "source": "dom-0018",
+    "target": "kit-0076",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-01 custom kit"
+  },
+  {
+    "source": "dom-0019",
+    "target": "kit-0077",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-01 custom kit"
+  },
+  {
+    "source": "dom-0020",
+    "target": "kit-0078",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-01 custom kit"
+  },
+  {
+    "source": "dom-0001",
+    "target": "dom-0002",
+    "relation": "redirects_to",
+    "strength": "strong",
+    "evidence": "HTTP 302 / JS redirect chain linking CAMP-01 SMS lure to payment/APK portal"
+  },
+  {
+    "source": "dom-0005",
+    "target": "dom-0006",
+    "relation": "redirects_to",
+    "strength": "strong",
+    "evidence": "HTTP 302 / JS redirect chain linking CAMP-01 SMS lure to payment/APK portal"
+  },
+  {
+    "source": "dom-0009",
+    "target": "dom-0010",
+    "relation": "redirects_to",
+    "strength": "strong",
+    "evidence": "HTTP 302 / JS redirect chain linking CAMP-01 SMS lure to payment/APK portal"
+  },
+  {
+    "source": "dom-0013",
+    "target": "dom-0014",
+    "relation": "redirects_to",
+    "strength": "strong",
+    "evidence": "HTTP 302 / JS redirect chain linking CAMP-01 SMS lure to payment/APK portal"
+  },
+  {
+    "source": "dom-0017",
+    "target": "dom-0018",
+    "relation": "redirects_to",
+    "strength": "strong",
+    "evidence": "HTTP 302 / JS redirect chain linking CAMP-01 SMS lure to payment/APK portal"
+  },
+  {
+    "source": "dom-0021",
+    "target": "dom-0022",
+    "relation": "redirects_to",
+    "strength": "strong",
+    "evidence": "HTTP 302 / JS redirect chain linking CAMP-01 SMS lure to payment/APK portal"
+  },
+  {
+    "source": "dom-0025",
+    "target": "dom-0026",
+    "relation": "redirects_to",
+    "strength": "strong",
+    "evidence": "HTTP 302 / JS redirect chain linking CAMP-01 SMS lure to payment/APK portal"
+  },
+  {
+    "source": "dom-0029",
+    "target": "dom-0030",
+    "relation": "redirects_to",
+    "strength": "strong",
+    "evidence": "HTTP 302 / JS redirect chain linking CAMP-01 SMS lure to payment/APK portal"
+  },
+  {
+    "source": "ph-0055",
+    "target": "upi-0041",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-01 UPI"
+  },
+  {
+    "source": "ph-0056",
+    "target": "upi-0042",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-01 UPI"
+  },
+  {
+    "source": "ph-0057",
+    "target": "upi-0043",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-01 UPI"
+  },
+  {
+    "source": "ph-0058",
+    "target": "upi-0044",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-01 UPI"
+  },
+  {
+    "source": "ph-0059",
+    "target": "upi-0045",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-01 UPI"
+  },
+  {
+    "source": "ph-0060",
+    "target": "upi-0046",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-01 UPI"
+  },
+  {
+    "source": "ph-0061",
+    "target": "upi-0047",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-01 UPI"
+  },
+  {
+    "source": "ph-0062",
+    "target": "upi-0048",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-01 UPI"
+  },
+  {
+    "source": "ph-0063",
+    "target": "upi-0049",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-01 UPI"
+  },
+  {
+    "source": "ph-0064",
+    "target": "upi-0050",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-01 UPI"
+  },
+  {
+    "source": "ph-0065",
+    "target": "upi-0051",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-01 UPI"
+  },
+  {
+    "source": "ph-0066",
+    "target": "upi-0052",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-01 UPI"
+  },
+  {
+    "source": "ph-0067",
+    "target": "upi-0053",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-01 UPI"
+  },
+  {
+    "source": "ph-0068",
+    "target": "upi-0054",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-01 UPI"
+  },
+  {
+    "source": "dom-0083",
+    "target": "ip-0115",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-02 server"
+  },
+  {
+    "source": "dom-0083",
+    "target": "ip-0116",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-02 IP block"
+  },
+  {
+    "source": "dom-0084",
+    "target": "ip-0116",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-02 server"
+  },
+  {
+    "source": "dom-0085",
+    "target": "ip-0117",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-02 server"
+  },
+  {
+    "source": "dom-0086",
+    "target": "ip-0118",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-02 server"
+  },
+  {
+    "source": "dom-0086",
+    "target": "ip-0119",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-02 IP block"
+  },
+  {
+    "source": "dom-0087",
+    "target": "ip-0119",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-02 server"
+  },
+  {
+    "source": "dom-0088",
+    "target": "ip-0120",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-02 server"
+  },
+  {
+    "source": "dom-0089",
+    "target": "ip-0121",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-02 server"
+  },
+  {
+    "source": "dom-0089",
+    "target": "ip-0122",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-02 IP block"
+  },
+  {
+    "source": "dom-0090",
+    "target": "ip-0122",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-02 server"
+  },
+  {
+    "source": "dom-0091",
+    "target": "ip-0115",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-02 server"
+  },
+  {
+    "source": "dom-0092",
+    "target": "ip-0116",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-02 server"
+  },
+  {
+    "source": "dom-0092",
+    "target": "ip-0117",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-02 IP block"
+  },
+  {
+    "source": "dom-0093",
+    "target": "ip-0117",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-02 server"
+  },
+  {
+    "source": "dom-0094",
+    "target": "ip-0118",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-02 server"
+  },
+  {
+    "source": "dom-0095",
+    "target": "ip-0119",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-02 server"
+  },
+  {
+    "source": "dom-0095",
+    "target": "ip-0120",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-02 IP block"
+  },
+  {
+    "source": "dom-0096",
+    "target": "ip-0120",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-02 server"
+  },
+  {
+    "source": "dom-0097",
+    "target": "ip-0121",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-02 server"
+  },
+  {
+    "source": "dom-0098",
+    "target": "ip-0122",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-02 server"
+  },
+  {
+    "source": "dom-0098",
+    "target": "ip-0115",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-02 IP block"
+  },
+  {
+    "source": "dom-0099",
+    "target": "ip-0115",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-02 server"
+  },
+  {
+    "source": "dom-0100",
+    "target": "ip-0116",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-02 server"
+  },
+  {
+    "source": "dom-0101",
+    "target": "ip-0117",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-02 server"
+  },
+  {
+    "source": "dom-0101",
+    "target": "ip-0118",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-02 IP block"
+  },
+  {
+    "source": "dom-0102",
+    "target": "ip-0118",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-02 server"
+  },
+  {
+    "source": "dom-0103",
+    "target": "ip-0119",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-02 server"
+  },
+  {
+    "source": "dom-0104",
+    "target": "ip-0120",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-02 server"
+  },
+  {
+    "source": "dom-0104",
+    "target": "ip-0121",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-02 IP block"
+  },
+  {
+    "source": "dom-0105",
+    "target": "ip-0121",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-02 server"
+  },
+  {
+    "source": "dom-0106",
+    "target": "ip-0122",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-02 server"
+  },
+  {
+    "source": "dom-0107",
+    "target": "ip-0115",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-02 server"
+  },
+  {
+    "source": "dom-0107",
+    "target": "ip-0116",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-02 IP block"
+  },
+  {
+    "source": "dom-0108",
+    "target": "ip-0116",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-02 server"
+  },
+  {
+    "source": "dom-0109",
+    "target": "ip-0117",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-02 server"
+  },
+  {
+    "source": "dom-0110",
+    "target": "ip-0118",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-02 server"
+  },
+  {
+    "source": "dom-0110",
+    "target": "ip-0119",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-02 IP block"
+  },
+  {
+    "source": "dom-0111",
+    "target": "ip-0119",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-02 server"
+  },
+  {
+    "source": "dom-0112",
+    "target": "ip-0120",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-02 server"
+  },
+  {
+    "source": "dom-0113",
+    "target": "ip-0121",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-02 server"
+  },
+  {
+    "source": "dom-0113",
+    "target": "ip-0122",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-02 IP block"
+  },
+  {
+    "source": "dom-0114",
+    "target": "ip-0122",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-02 server"
+  },
+  {
+    "source": "dom-0083",
+    "target": "cert-0151",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-02)"
+  },
+  {
+    "source": "dom-0084",
+    "target": "cert-0152",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-02)"
+  },
+  {
+    "source": "dom-0085",
+    "target": "cert-0153",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-02)"
+  },
+  {
+    "source": "dom-0086",
+    "target": "cert-0154",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-02)"
+  },
+  {
+    "source": "dom-0087",
+    "target": "cert-0155",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-02)"
+  },
+  {
+    "source": "dom-0088",
+    "target": "cert-0156",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-02)"
+  },
+  {
+    "source": "dom-0089",
+    "target": "cert-0151",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-02)"
+  },
+  {
+    "source": "dom-0090",
+    "target": "cert-0152",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-02)"
+  },
+  {
+    "source": "dom-0091",
+    "target": "cert-0153",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-02)"
+  },
+  {
+    "source": "dom-0092",
+    "target": "cert-0154",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-02)"
+  },
+  {
+    "source": "dom-0093",
+    "target": "cert-0155",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-02)"
+  },
+  {
+    "source": "dom-0094",
+    "target": "cert-0156",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-02)"
+  },
+  {
+    "source": "dom-0095",
+    "target": "cert-0151",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-02)"
+  },
+  {
+    "source": "dom-0096",
+    "target": "cert-0152",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-02)"
+  },
+  {
+    "source": "dom-0097",
+    "target": "cert-0153",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-02)"
+  },
+  {
+    "source": "dom-0098",
+    "target": "cert-0154",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-02)"
+  },
+  {
+    "source": "dom-0099",
+    "target": "cert-0155",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-02)"
+  },
+  {
+    "source": "dom-0100",
+    "target": "cert-0156",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-02)"
+  },
+  {
+    "source": "dom-0101",
+    "target": "cert-0151",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-02)"
+  },
+  {
+    "source": "dom-0102",
+    "target": "cert-0152",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-02)"
+  },
+  {
+    "source": "dom-0103",
+    "target": "cert-0153",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-02)"
+  },
+  {
+    "source": "dom-0104",
+    "target": "cert-0154",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-02)"
+  },
+  {
+    "source": "dom-0105",
+    "target": "cert-0155",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-02)"
+  },
+  {
+    "source": "dom-0106",
+    "target": "cert-0156",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-02)"
+  },
+  {
+    "source": "dom-0107",
+    "target": "cert-0151",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-02)"
+  },
+  {
+    "source": "dom-0108",
+    "target": "cert-0152",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-02)"
+  },
+  {
+    "source": "dom-0109",
+    "target": "cert-0153",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-02)"
+  },
+  {
+    "source": "dom-0110",
+    "target": "cert-0154",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-02)"
+  },
+  {
+    "source": "dom-0111",
+    "target": "cert-0155",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-02)"
+  },
+  {
+    "source": "dom-0112",
+    "target": "cert-0156",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-02)"
+  },
+  {
+    "source": "dom-0113",
+    "target": "cert-0151",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-02)"
+  },
+  {
+    "source": "dom-0114",
+    "target": "cert-0152",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-02)"
+  },
+  {
+    "source": "dom-0083",
+    "target": "upi-0123",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for post.kyc01@fakeupi"
+  },
+  {
+    "source": "dom-0084",
+    "target": "upi-0124",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for post.kyc02@fakeupi"
+  },
+  {
+    "source": "dom-0085",
+    "target": "upi-0125",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for post.kyc03@fakeupi"
+  },
+  {
+    "source": "dom-0086",
+    "target": "upi-0126",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for post.kyc04@fakeupi"
+  },
+  {
+    "source": "dom-0087",
+    "target": "upi-0127",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for post.kyc05@fakeupi"
+  },
+  {
+    "source": "dom-0088",
+    "target": "upi-0128",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for post.kyc06@fakeupi"
+  },
+  {
+    "source": "dom-0089",
+    "target": "upi-0129",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for post.kyc07@fakeupi"
+  },
+  {
+    "source": "dom-0090",
+    "target": "upi-0130",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for post.kyc08@fakeupi"
+  },
+  {
+    "source": "dom-0091",
+    "target": "upi-0131",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for post.kyc09@fakeupi"
+  },
+  {
+    "source": "dom-0092",
+    "target": "upi-0132",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for post.kyc10@fakeupi"
+  },
+  {
+    "source": "dom-0093",
+    "target": "upi-0133",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for post.kyc11@fakeupi"
+  },
+  {
+    "source": "dom-0094",
+    "target": "upi-0134",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for post.kyc12@fakeupi"
+  },
+  {
+    "source": "dom-0095",
+    "target": "upi-0135",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for post.kyc13@fakeupi"
+  },
+  {
+    "source": "dom-0096",
+    "target": "upi-0136",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for post.kyc14@fakeupi"
+  },
+  {
+    "source": "dom-0097",
+    "target": "upi-0123",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for post.kyc01@fakeupi"
+  },
+  {
+    "source": "dom-0098",
+    "target": "upi-0124",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for post.kyc02@fakeupi"
+  },
+  {
+    "source": "dom-0099",
+    "target": "upi-0125",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for post.kyc03@fakeupi"
+  },
+  {
+    "source": "dom-0100",
+    "target": "upi-0126",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for post.kyc04@fakeupi"
+  },
+  {
+    "source": "dom-0101",
+    "target": "upi-0127",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for post.kyc05@fakeupi"
+  },
+  {
+    "source": "dom-0102",
+    "target": "upi-0128",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for post.kyc06@fakeupi"
+  },
+  {
+    "source": "dom-0103",
+    "target": "upi-0129",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for post.kyc07@fakeupi"
+  },
+  {
+    "source": "dom-0104",
+    "target": "upi-0130",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for post.kyc08@fakeupi"
+  },
+  {
+    "source": "dom-0105",
+    "target": "upi-0131",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for post.kyc09@fakeupi"
+  },
+  {
+    "source": "dom-0106",
+    "target": "upi-0132",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for post.kyc10@fakeupi"
+  },
+  {
+    "source": "dom-0107",
+    "target": "upi-0133",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for post.kyc11@fakeupi"
+  },
+  {
+    "source": "dom-0108",
+    "target": "upi-0134",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for post.kyc12@fakeupi"
+  },
+  {
+    "source": "dom-0109",
+    "target": "upi-0135",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for post.kyc13@fakeupi"
+  },
+  {
+    "source": "dom-0110",
+    "target": "upi-0136",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for post.kyc14@fakeupi"
+  },
+  {
+    "source": "dom-0111",
+    "target": "upi-0123",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for post.kyc01@fakeupi"
+  },
+  {
+    "source": "dom-0112",
+    "target": "upi-0124",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for post.kyc02@fakeupi"
+  },
+  {
+    "source": "dom-0113",
+    "target": "upi-0125",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for post.kyc03@fakeupi"
+  },
+  {
+    "source": "dom-0114",
+    "target": "upi-0126",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for post.kyc04@fakeupi"
+  },
+  {
+    "source": "dom-0084",
+    "target": "upi-0123",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-02 payment API response"
+  },
+  {
+    "source": "dom-0086",
+    "target": "upi-0124",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-02 payment API response"
+  },
+  {
+    "source": "dom-0088",
+    "target": "upi-0125",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-02 payment API response"
+  },
+  {
+    "source": "dom-0090",
+    "target": "upi-0126",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-02 payment API response"
+  },
+  {
+    "source": "dom-0092",
+    "target": "upi-0127",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-02 payment API response"
+  },
+  {
+    "source": "dom-0094",
+    "target": "upi-0128",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-02 payment API response"
+  },
+  {
+    "source": "dom-0096",
+    "target": "upi-0129",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-02 payment API response"
+  },
+  {
+    "source": "dom-0098",
+    "target": "upi-0130",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-02 payment API response"
+  },
+  {
+    "source": "dom-0100",
+    "target": "upi-0131",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-02 payment API response"
+  },
+  {
+    "source": "dom-0102",
+    "target": "upi-0132",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-02 payment API response"
+  },
+  {
+    "source": "dom-0104",
+    "target": "upi-0133",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-02 payment API response"
+  },
+  {
+    "source": "dom-0106",
+    "target": "upi-0134",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-02 payment API response"
+  },
+  {
+    "source": "dom-0108",
+    "target": "upi-0135",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-02 payment API response"
+  },
+  {
+    "source": "dom-0083",
+    "target": "ph-0137",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-02 lure page"
+  },
+  {
+    "source": "dom-0097",
+    "target": "ph-0137",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-02 operator phone"
+  },
+  {
+    "source": "dom-0084",
+    "target": "ph-0138",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-02 lure page"
+  },
+  {
+    "source": "dom-0098",
+    "target": "ph-0138",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-02 operator phone"
+  },
+  {
+    "source": "dom-0085",
+    "target": "ph-0139",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-02 lure page"
+  },
+  {
+    "source": "dom-0099",
+    "target": "ph-0139",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-02 operator phone"
+  },
+  {
+    "source": "dom-0086",
+    "target": "ph-0140",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-02 lure page"
+  },
+  {
+    "source": "dom-0100",
+    "target": "ph-0140",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-02 operator phone"
+  },
+  {
+    "source": "dom-0087",
+    "target": "ph-0141",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-02 lure page"
+  },
+  {
+    "source": "dom-0101",
+    "target": "ph-0141",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-02 operator phone"
+  },
+  {
+    "source": "dom-0088",
+    "target": "ph-0142",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-02 lure page"
+  },
+  {
+    "source": "dom-0102",
+    "target": "ph-0142",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-02 operator phone"
+  },
+  {
+    "source": "dom-0089",
+    "target": "ph-0143",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-02 lure page"
+  },
+  {
+    "source": "dom-0103",
+    "target": "ph-0143",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-02 operator phone"
+  },
+  {
+    "source": "dom-0090",
+    "target": "ph-0144",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-02 lure page"
+  },
+  {
+    "source": "dom-0104",
+    "target": "ph-0144",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-02 operator phone"
+  },
+  {
+    "source": "dom-0091",
+    "target": "ph-0145",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-02 lure page"
+  },
+  {
+    "source": "dom-0105",
+    "target": "ph-0145",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-02 operator phone"
+  },
+  {
+    "source": "dom-0092",
+    "target": "ph-0146",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-02 lure page"
+  },
+  {
+    "source": "dom-0106",
+    "target": "ph-0146",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-02 operator phone"
+  },
+  {
+    "source": "dom-0093",
+    "target": "ph-0147",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-02 lure page"
+  },
+  {
+    "source": "dom-0107",
+    "target": "ph-0147",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-02 operator phone"
+  },
+  {
+    "source": "dom-0094",
+    "target": "ph-0148",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-02 lure page"
+  },
+  {
+    "source": "dom-0108",
+    "target": "ph-0148",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-02 operator phone"
+  },
+  {
+    "source": "dom-0095",
+    "target": "ph-0149",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-02 lure page"
+  },
+  {
+    "source": "dom-0109",
+    "target": "ph-0149",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-02 operator phone"
+  },
+  {
+    "source": "dom-0096",
+    "target": "ph-0150",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-02 lure page"
+  },
+  {
+    "source": "dom-0110",
+    "target": "ph-0150",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-02 operator phone"
+  },
+  {
+    "source": "dom-0083",
+    "target": "ana-0161",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-02 domains"
+  },
+  {
+    "source": "dom-0084",
+    "target": "ana-0162",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-02 domains"
+  },
+  {
+    "source": "dom-0085",
+    "target": "ana-0163",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-02 domains"
+  },
+  {
+    "source": "dom-0086",
+    "target": "ana-0164",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-02 domains"
+  },
+  {
+    "source": "dom-0087",
+    "target": "ana-0161",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-02 domains"
+  },
+  {
+    "source": "dom-0088",
+    "target": "ana-0162",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-02 domains"
+  },
+  {
+    "source": "dom-0089",
+    "target": "ana-0163",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-02 domains"
+  },
+  {
+    "source": "dom-0090",
+    "target": "ana-0164",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-02 domains"
+  },
+  {
+    "source": "dom-0091",
+    "target": "ana-0161",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-02 domains"
+  },
+  {
+    "source": "dom-0092",
+    "target": "ana-0162",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-02 domains"
+  },
+  {
+    "source": "dom-0093",
+    "target": "ana-0163",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-02 domains"
+  },
+  {
+    "source": "dom-0094",
+    "target": "ana-0164",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-02 domains"
+  },
+  {
+    "source": "dom-0095",
+    "target": "ana-0161",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-02 domains"
+  },
+  {
+    "source": "dom-0096",
+    "target": "ana-0162",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-02 domains"
+  },
+  {
+    "source": "dom-0097",
+    "target": "ana-0163",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-02 domains"
+  },
+  {
+    "source": "dom-0098",
+    "target": "ana-0164",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-02 domains"
+  },
+  {
+    "source": "dom-0099",
+    "target": "ana-0161",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-02 domains"
+  },
+  {
+    "source": "dom-0100",
+    "target": "ana-0162",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-02 domains"
+  },
+  {
+    "source": "dom-0101",
+    "target": "ana-0163",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-02 domains"
+  },
+  {
+    "source": "dom-0102",
+    "target": "ana-0164",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-02 domains"
+  },
+  {
+    "source": "dom-0083",
+    "target": "kit-0157",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-02 custom kit"
+  },
+  {
+    "source": "dom-0084",
+    "target": "kit-0158",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-02 custom kit"
+  },
+  {
+    "source": "dom-0085",
+    "target": "kit-0159",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-02 custom kit"
+  },
+  {
+    "source": "dom-0086",
+    "target": "kit-0160",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-02 custom kit"
+  },
+  {
+    "source": "dom-0087",
+    "target": "kit-0157",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-02 custom kit"
+  },
+  {
+    "source": "dom-0088",
+    "target": "kit-0158",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-02 custom kit"
+  },
+  {
+    "source": "dom-0089",
+    "target": "kit-0159",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-02 custom kit"
+  },
+  {
+    "source": "dom-0090",
+    "target": "kit-0160",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-02 custom kit"
+  },
+  {
+    "source": "dom-0091",
+    "target": "kit-0157",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-02 custom kit"
+  },
+  {
+    "source": "dom-0092",
+    "target": "kit-0158",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-02 custom kit"
+  },
+  {
+    "source": "dom-0093",
+    "target": "kit-0159",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-02 custom kit"
+  },
+  {
+    "source": "dom-0094",
+    "target": "kit-0160",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-02 custom kit"
+  },
+  {
+    "source": "dom-0095",
+    "target": "kit-0157",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-02 custom kit"
+  },
+  {
+    "source": "dom-0096",
+    "target": "kit-0158",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-02 custom kit"
+  },
+  {
+    "source": "dom-0097",
+    "target": "kit-0159",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-02 custom kit"
+  },
+  {
+    "source": "dom-0098",
+    "target": "kit-0160",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-02 custom kit"
+  },
+  {
+    "source": "dom-0099",
+    "target": "kit-0157",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-02 custom kit"
+  },
+  {
+    "source": "dom-0100",
+    "target": "kit-0158",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-02 custom kit"
+  },
+  {
+    "source": "dom-0101",
+    "target": "kit-0159",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-02 custom kit"
+  },
+  {
+    "source": "dom-0102",
+    "target": "kit-0160",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-02 custom kit"
+  },
+  {
+    "source": "dom-0083",
+    "target": "dom-0084",
+    "relation": "redirects_to",
+    "strength": "strong",
+    "evidence": "HTTP 302 / JS redirect chain linking CAMP-02 SMS lure to payment/APK portal"
+  },
+  {
+    "source": "dom-0087",
+    "target": "dom-0088",
+    "relation": "redirects_to",
+    "strength": "strong",
+    "evidence": "HTTP 302 / JS redirect chain linking CAMP-02 SMS lure to payment/APK portal"
+  },
+  {
+    "source": "dom-0091",
+    "target": "dom-0092",
+    "relation": "redirects_to",
+    "strength": "strong",
+    "evidence": "HTTP 302 / JS redirect chain linking CAMP-02 SMS lure to payment/APK portal"
+  },
+  {
+    "source": "dom-0095",
+    "target": "dom-0096",
+    "relation": "redirects_to",
+    "strength": "strong",
+    "evidence": "HTTP 302 / JS redirect chain linking CAMP-02 SMS lure to payment/APK portal"
+  },
+  {
+    "source": "dom-0099",
+    "target": "dom-0100",
+    "relation": "redirects_to",
+    "strength": "strong",
+    "evidence": "HTTP 302 / JS redirect chain linking CAMP-02 SMS lure to payment/APK portal"
+  },
+  {
+    "source": "dom-0103",
+    "target": "dom-0104",
+    "relation": "redirects_to",
+    "strength": "strong",
+    "evidence": "HTTP 302 / JS redirect chain linking CAMP-02 SMS lure to payment/APK portal"
+  },
+  {
+    "source": "dom-0107",
+    "target": "dom-0108",
+    "relation": "redirects_to",
+    "strength": "strong",
+    "evidence": "HTTP 302 / JS redirect chain linking CAMP-02 SMS lure to payment/APK portal"
+  },
+  {
+    "source": "dom-0111",
+    "target": "dom-0112",
+    "relation": "redirects_to",
+    "strength": "strong",
+    "evidence": "HTTP 302 / JS redirect chain linking CAMP-02 SMS lure to payment/APK portal"
+  },
+  {
+    "source": "ph-0137",
+    "target": "upi-0123",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-02 UPI"
+  },
+  {
+    "source": "ph-0138",
+    "target": "upi-0124",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-02 UPI"
+  },
+  {
+    "source": "ph-0139",
+    "target": "upi-0125",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-02 UPI"
+  },
+  {
+    "source": "ph-0140",
+    "target": "upi-0126",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-02 UPI"
+  },
+  {
+    "source": "ph-0141",
+    "target": "upi-0127",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-02 UPI"
+  },
+  {
+    "source": "ph-0142",
+    "target": "upi-0128",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-02 UPI"
+  },
+  {
+    "source": "ph-0143",
+    "target": "upi-0129",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-02 UPI"
+  },
+  {
+    "source": "ph-0144",
+    "target": "upi-0130",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-02 UPI"
+  },
+  {
+    "source": "ph-0145",
+    "target": "upi-0131",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-02 UPI"
+  },
+  {
+    "source": "ph-0146",
+    "target": "upi-0132",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-02 UPI"
+  },
+  {
+    "source": "ph-0147",
+    "target": "upi-0133",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-02 UPI"
+  },
+  {
+    "source": "ph-0148",
+    "target": "upi-0134",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-02 UPI"
+  },
+  {
+    "source": "ph-0149",
+    "target": "upi-0135",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-02 UPI"
+  },
+  {
+    "source": "ph-0150",
+    "target": "upi-0136",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-02 UPI"
+  },
+  {
+    "source": "dom-0165",
+    "target": "ip-0199",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0165",
+    "target": "ip-0200",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-03 IP block"
+  },
+  {
+    "source": "dom-0166",
+    "target": "ip-0200",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0167",
+    "target": "ip-0201",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0168",
+    "target": "ip-0202",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0168",
+    "target": "ip-0203",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-03 IP block"
+  },
+  {
+    "source": "dom-0169",
+    "target": "ip-0203",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0170",
+    "target": "ip-0204",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0171",
+    "target": "ip-0205",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0171",
+    "target": "ip-0206",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-03 IP block"
+  },
+  {
+    "source": "dom-0172",
+    "target": "ip-0206",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0173",
+    "target": "ip-0199",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0174",
+    "target": "ip-0200",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0174",
+    "target": "ip-0201",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-03 IP block"
+  },
+  {
+    "source": "dom-0175",
+    "target": "ip-0201",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0176",
+    "target": "ip-0202",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0177",
+    "target": "ip-0203",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0177",
+    "target": "ip-0204",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-03 IP block"
+  },
+  {
+    "source": "dom-0178",
+    "target": "ip-0204",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0179",
+    "target": "ip-0205",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0180",
+    "target": "ip-0206",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0180",
+    "target": "ip-0199",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-03 IP block"
+  },
+  {
+    "source": "dom-0181",
+    "target": "ip-0199",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0182",
+    "target": "ip-0200",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0183",
+    "target": "ip-0201",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0183",
+    "target": "ip-0202",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-03 IP block"
+  },
+  {
+    "source": "dom-0184",
+    "target": "ip-0202",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0185",
+    "target": "ip-0203",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0186",
+    "target": "ip-0204",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0186",
+    "target": "ip-0205",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-03 IP block"
+  },
+  {
+    "source": "dom-0187",
+    "target": "ip-0205",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0188",
+    "target": "ip-0206",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0189",
+    "target": "ip-0199",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0189",
+    "target": "ip-0200",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-03 IP block"
+  },
+  {
+    "source": "dom-0190",
+    "target": "ip-0200",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0191",
+    "target": "ip-0201",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0192",
+    "target": "ip-0202",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0192",
+    "target": "ip-0203",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-03 IP block"
+  },
+  {
+    "source": "dom-0193",
+    "target": "ip-0203",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0194",
+    "target": "ip-0204",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0195",
+    "target": "ip-0205",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0195",
+    "target": "ip-0206",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-03 IP block"
+  },
+  {
+    "source": "dom-0196",
+    "target": "ip-0206",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0197",
+    "target": "ip-0199",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0198",
+    "target": "ip-0200",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-03 server"
+  },
+  {
+    "source": "dom-0198",
+    "target": "ip-0201",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-03 IP block"
+  },
+  {
+    "source": "dom-0165",
+    "target": "cert-0235",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0166",
+    "target": "cert-0236",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0167",
+    "target": "cert-0237",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0168",
+    "target": "cert-0238",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0169",
+    "target": "cert-0239",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0170",
+    "target": "cert-0240",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0171",
+    "target": "cert-0235",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0172",
+    "target": "cert-0236",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0173",
+    "target": "cert-0237",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0174",
+    "target": "cert-0238",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0175",
+    "target": "cert-0239",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0176",
+    "target": "cert-0240",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0177",
+    "target": "cert-0235",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0178",
+    "target": "cert-0236",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0179",
+    "target": "cert-0237",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0180",
+    "target": "cert-0238",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0181",
+    "target": "cert-0239",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0182",
+    "target": "cert-0240",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0183",
+    "target": "cert-0235",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0184",
+    "target": "cert-0236",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0185",
+    "target": "cert-0237",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0186",
+    "target": "cert-0238",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0187",
+    "target": "cert-0239",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0188",
+    "target": "cert-0240",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0189",
+    "target": "cert-0235",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0190",
+    "target": "cert-0236",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0191",
+    "target": "cert-0237",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0192",
+    "target": "cert-0238",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0193",
+    "target": "cert-0239",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0194",
+    "target": "cert-0240",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0195",
+    "target": "cert-0235",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0196",
+    "target": "cert-0236",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0197",
+    "target": "cert-0237",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0198",
+    "target": "cert-0238",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-03)"
+  },
+  {
+    "source": "dom-0165",
+    "target": "upi-0207",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for zenith.vip@fakeupi"
+  },
+  {
+    "source": "dom-0166",
+    "target": "upi-0208",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for task.reward01@fakeupi"
+  },
+  {
+    "source": "dom-0167",
+    "target": "upi-0209",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for task.reward02@fakeupi"
+  },
+  {
+    "source": "dom-0168",
+    "target": "upi-0210",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for task.reward03@fakeupi"
+  },
+  {
+    "source": "dom-0169",
+    "target": "upi-0211",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for task.reward04@fakeupi"
+  },
+  {
+    "source": "dom-0170",
+    "target": "upi-0212",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for task.reward05@fakeupi"
+  },
+  {
+    "source": "dom-0171",
+    "target": "upi-0213",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for task.reward06@fakeupi"
+  },
+  {
+    "source": "dom-0172",
+    "target": "upi-0214",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for task.reward07@fakeupi"
+  },
+  {
+    "source": "dom-0173",
+    "target": "upi-0215",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for task.reward08@fakeupi"
+  },
+  {
+    "source": "dom-0174",
+    "target": "upi-0216",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for task.reward09@fakeupi"
+  },
+  {
+    "source": "dom-0175",
+    "target": "upi-0217",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for task.reward10@fakeupi"
+  },
+  {
+    "source": "dom-0176",
+    "target": "upi-0218",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for task.reward11@fakeupi"
+  },
+  {
+    "source": "dom-0177",
+    "target": "upi-0219",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for task.reward12@fakeupi"
+  },
+  {
+    "source": "dom-0178",
+    "target": "upi-0220",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for task.reward13@fakeupi"
+  },
+  {
+    "source": "dom-0179",
+    "target": "upi-0207",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for zenith.vip@fakeupi"
+  },
+  {
+    "source": "dom-0180",
+    "target": "upi-0208",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for task.reward01@fakeupi"
+  },
+  {
+    "source": "dom-0181",
+    "target": "upi-0209",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for task.reward02@fakeupi"
+  },
+  {
+    "source": "dom-0182",
+    "target": "upi-0210",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for task.reward03@fakeupi"
+  },
+  {
+    "source": "dom-0183",
+    "target": "upi-0211",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for task.reward04@fakeupi"
+  },
+  {
+    "source": "dom-0184",
+    "target": "upi-0212",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for task.reward05@fakeupi"
+  },
+  {
+    "source": "dom-0185",
+    "target": "upi-0213",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for task.reward06@fakeupi"
+  },
+  {
+    "source": "dom-0186",
+    "target": "upi-0214",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for task.reward07@fakeupi"
+  },
+  {
+    "source": "dom-0187",
+    "target": "upi-0215",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for task.reward08@fakeupi"
+  },
+  {
+    "source": "dom-0188",
+    "target": "upi-0216",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for task.reward09@fakeupi"
+  },
+  {
+    "source": "dom-0189",
+    "target": "upi-0217",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for task.reward10@fakeupi"
+  },
+  {
+    "source": "dom-0190",
+    "target": "upi-0218",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for task.reward11@fakeupi"
+  },
+  {
+    "source": "dom-0191",
+    "target": "upi-0219",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for task.reward12@fakeupi"
+  },
+  {
+    "source": "dom-0192",
+    "target": "upi-0220",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for task.reward13@fakeupi"
+  },
+  {
+    "source": "dom-0193",
+    "target": "upi-0207",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for zenith.vip@fakeupi"
+  },
+  {
+    "source": "dom-0194",
+    "target": "upi-0208",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for task.reward01@fakeupi"
+  },
+  {
+    "source": "dom-0195",
+    "target": "upi-0209",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for task.reward02@fakeupi"
+  },
+  {
+    "source": "dom-0196",
+    "target": "upi-0210",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for task.reward03@fakeupi"
+  },
+  {
+    "source": "dom-0197",
+    "target": "upi-0211",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for task.reward04@fakeupi"
+  },
+  {
+    "source": "dom-0198",
+    "target": "upi-0212",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for task.reward05@fakeupi"
+  },
+  {
+    "source": "dom-0166",
+    "target": "upi-0207",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-03 payment API response"
+  },
+  {
+    "source": "dom-0168",
+    "target": "upi-0208",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-03 payment API response"
+  },
+  {
+    "source": "dom-0170",
+    "target": "upi-0209",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-03 payment API response"
+  },
+  {
+    "source": "dom-0172",
+    "target": "upi-0210",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-03 payment API response"
+  },
+  {
+    "source": "dom-0174",
+    "target": "upi-0211",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-03 payment API response"
+  },
+  {
+    "source": "dom-0176",
+    "target": "upi-0212",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-03 payment API response"
+  },
+  {
+    "source": "dom-0178",
+    "target": "upi-0213",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-03 payment API response"
+  },
+  {
+    "source": "dom-0180",
+    "target": "upi-0214",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-03 payment API response"
+  },
+  {
+    "source": "dom-0182",
+    "target": "upi-0215",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-03 payment API response"
+  },
+  {
+    "source": "dom-0184",
+    "target": "upi-0216",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-03 payment API response"
+  },
+  {
+    "source": "dom-0186",
+    "target": "upi-0217",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-03 payment API response"
+  },
+  {
+    "source": "dom-0188",
+    "target": "upi-0218",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-03 payment API response"
+  },
+  {
+    "source": "dom-0190",
+    "target": "upi-0219",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-03 payment API response"
+  },
+  {
+    "source": "dom-0165",
+    "target": "ph-0221",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-03 lure page"
+  },
+  {
+    "source": "dom-0179",
+    "target": "ph-0221",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-03 operator phone"
+  },
+  {
+    "source": "dom-0166",
+    "target": "ph-0222",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-03 lure page"
+  },
+  {
+    "source": "dom-0180",
+    "target": "ph-0222",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-03 operator phone"
+  },
+  {
+    "source": "dom-0167",
+    "target": "ph-0223",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-03 lure page"
+  },
+  {
+    "source": "dom-0181",
+    "target": "ph-0223",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-03 operator phone"
+  },
+  {
+    "source": "dom-0168",
+    "target": "ph-0224",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-03 lure page"
+  },
+  {
+    "source": "dom-0182",
+    "target": "ph-0224",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-03 operator phone"
+  },
+  {
+    "source": "dom-0169",
+    "target": "ph-0225",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-03 lure page"
+  },
+  {
+    "source": "dom-0183",
+    "target": "ph-0225",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-03 operator phone"
+  },
+  {
+    "source": "dom-0170",
+    "target": "ph-0226",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-03 lure page"
+  },
+  {
+    "source": "dom-0184",
+    "target": "ph-0226",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-03 operator phone"
+  },
+  {
+    "source": "dom-0171",
+    "target": "ph-0227",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-03 lure page"
+  },
+  {
+    "source": "dom-0185",
+    "target": "ph-0227",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-03 operator phone"
+  },
+  {
+    "source": "dom-0172",
+    "target": "ph-0228",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-03 lure page"
+  },
+  {
+    "source": "dom-0186",
+    "target": "ph-0228",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-03 operator phone"
+  },
+  {
+    "source": "dom-0173",
+    "target": "ph-0229",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-03 lure page"
+  },
+  {
+    "source": "dom-0187",
+    "target": "ph-0229",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-03 operator phone"
+  },
+  {
+    "source": "dom-0174",
+    "target": "ph-0230",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-03 lure page"
+  },
+  {
+    "source": "dom-0188",
+    "target": "ph-0230",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-03 operator phone"
+  },
+  {
+    "source": "dom-0175",
+    "target": "ph-0231",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-03 lure page"
+  },
+  {
+    "source": "dom-0189",
+    "target": "ph-0231",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-03 operator phone"
+  },
+  {
+    "source": "dom-0176",
+    "target": "ph-0232",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-03 lure page"
+  },
+  {
+    "source": "dom-0190",
+    "target": "ph-0232",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-03 operator phone"
+  },
+  {
+    "source": "dom-0177",
+    "target": "ph-0233",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-03 lure page"
+  },
+  {
+    "source": "dom-0191",
+    "target": "ph-0233",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-03 operator phone"
+  },
+  {
+    "source": "dom-0178",
+    "target": "ph-0234",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-03 lure page"
+  },
+  {
+    "source": "dom-0192",
+    "target": "ph-0234",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-03 operator phone"
+  },
+  {
+    "source": "dom-0165",
+    "target": "ana-0245",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-03 domains"
+  },
+  {
+    "source": "dom-0166",
+    "target": "ana-0246",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-03 domains"
+  },
+  {
+    "source": "dom-0167",
+    "target": "ana-0247",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-03 domains"
+  },
+  {
+    "source": "dom-0168",
+    "target": "ana-0248",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-03 domains"
+  },
+  {
+    "source": "dom-0169",
+    "target": "ana-0245",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-03 domains"
+  },
+  {
+    "source": "dom-0170",
+    "target": "ana-0246",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-03 domains"
+  },
+  {
+    "source": "dom-0171",
+    "target": "ana-0247",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-03 domains"
+  },
+  {
+    "source": "dom-0172",
+    "target": "ana-0248",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-03 domains"
+  },
+  {
+    "source": "dom-0173",
+    "target": "ana-0245",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-03 domains"
+  },
+  {
+    "source": "dom-0174",
+    "target": "ana-0246",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-03 domains"
+  },
+  {
+    "source": "dom-0175",
+    "target": "ana-0247",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-03 domains"
+  },
+  {
+    "source": "dom-0176",
+    "target": "ana-0248",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-03 domains"
+  },
+  {
+    "source": "dom-0177",
+    "target": "ana-0245",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-03 domains"
+  },
+  {
+    "source": "dom-0178",
+    "target": "ana-0246",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-03 domains"
+  },
+  {
+    "source": "dom-0179",
+    "target": "ana-0247",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-03 domains"
+  },
+  {
+    "source": "dom-0180",
+    "target": "ana-0248",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-03 domains"
+  },
+  {
+    "source": "dom-0181",
+    "target": "ana-0245",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-03 domains"
+  },
+  {
+    "source": "dom-0182",
+    "target": "ana-0246",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-03 domains"
+  },
+  {
+    "source": "dom-0183",
+    "target": "ana-0247",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-03 domains"
+  },
+  {
+    "source": "dom-0184",
+    "target": "ana-0248",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-03 domains"
+  },
+  {
+    "source": "dom-0165",
+    "target": "kit-0241",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-03 custom kit"
+  },
+  {
+    "source": "dom-0166",
+    "target": "kit-0242",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-03 custom kit"
+  },
+  {
+    "source": "dom-0167",
+    "target": "kit-0243",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-03 custom kit"
+  },
+  {
+    "source": "dom-0168",
+    "target": "kit-0244",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-03 custom kit"
+  },
+  {
+    "source": "dom-0169",
+    "target": "kit-0241",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-03 custom kit"
+  },
+  {
+    "source": "dom-0170",
+    "target": "kit-0242",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-03 custom kit"
+  },
+  {
+    "source": "dom-0171",
+    "target": "kit-0243",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-03 custom kit"
+  },
+  {
+    "source": "dom-0172",
+    "target": "kit-0244",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-03 custom kit"
+  },
+  {
+    "source": "dom-0173",
+    "target": "kit-0241",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-03 custom kit"
+  },
+  {
+    "source": "dom-0174",
+    "target": "kit-0242",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-03 custom kit"
+  },
+  {
+    "source": "dom-0175",
+    "target": "kit-0243",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-03 custom kit"
+  },
+  {
+    "source": "dom-0176",
+    "target": "kit-0244",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-03 custom kit"
+  },
+  {
+    "source": "dom-0177",
+    "target": "kit-0241",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-03 custom kit"
+  },
+  {
+    "source": "dom-0178",
+    "target": "kit-0242",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-03 custom kit"
+  },
+  {
+    "source": "dom-0179",
+    "target": "kit-0243",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-03 custom kit"
+  },
+  {
+    "source": "dom-0180",
+    "target": "kit-0244",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-03 custom kit"
+  },
+  {
+    "source": "dom-0181",
+    "target": "kit-0241",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-03 custom kit"
+  },
+  {
+    "source": "dom-0182",
+    "target": "kit-0242",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-03 custom kit"
+  },
+  {
+    "source": "dom-0183",
+    "target": "kit-0243",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-03 custom kit"
+  },
+  {
+    "source": "dom-0184",
+    "target": "kit-0244",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-03 custom kit"
+  },
+  {
+    "source": "dom-0165",
+    "target": "dom-0166",
+    "relation": "redirects_to",
+    "strength": "strong",
+    "evidence": "HTTP 302 / JS redirect chain linking CAMP-03 SMS lure to payment/APK portal"
+  },
+  {
+    "source": "dom-0169",
+    "target": "dom-0170",
+    "relation": "redirects_to",
+    "strength": "strong",
+    "evidence": "HTTP 302 / JS redirect chain linking CAMP-03 SMS lure to payment/APK portal"
+  },
+  {
+    "source": "dom-0173",
+    "target": "dom-0174",
+    "relation": "redirects_to",
+    "strength": "strong",
+    "evidence": "HTTP 302 / JS redirect chain linking CAMP-03 SMS lure to payment/APK portal"
+  },
+  {
+    "source": "dom-0177",
+    "target": "dom-0178",
+    "relation": "redirects_to",
+    "strength": "strong",
+    "evidence": "HTTP 302 / JS redirect chain linking CAMP-03 SMS lure to payment/APK portal"
+  },
+  {
+    "source": "dom-0181",
+    "target": "dom-0182",
+    "relation": "redirects_to",
+    "strength": "strong",
+    "evidence": "HTTP 302 / JS redirect chain linking CAMP-03 SMS lure to payment/APK portal"
+  },
+  {
+    "source": "dom-0185",
+    "target": "dom-0186",
+    "relation": "redirects_to",
+    "strength": "strong",
+    "evidence": "HTTP 302 / JS redirect chain linking CAMP-03 SMS lure to payment/APK portal"
+  },
+  {
+    "source": "dom-0189",
+    "target": "dom-0190",
+    "relation": "redirects_to",
+    "strength": "strong",
+    "evidence": "HTTP 302 / JS redirect chain linking CAMP-03 SMS lure to payment/APK portal"
+  },
+  {
+    "source": "dom-0193",
+    "target": "dom-0194",
+    "relation": "redirects_to",
+    "strength": "strong",
+    "evidence": "HTTP 302 / JS redirect chain linking CAMP-03 SMS lure to payment/APK portal"
+  },
+  {
+    "source": "dom-0197",
+    "target": "dom-0198",
+    "relation": "redirects_to",
+    "strength": "strong",
+    "evidence": "HTTP 302 / JS redirect chain linking CAMP-03 SMS lure to payment/APK portal"
+  },
+  {
+    "source": "ph-0221",
+    "target": "upi-0207",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-03 UPI"
+  },
+  {
+    "source": "ph-0222",
+    "target": "upi-0208",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-03 UPI"
+  },
+  {
+    "source": "ph-0223",
+    "target": "upi-0209",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-03 UPI"
+  },
+  {
+    "source": "ph-0224",
+    "target": "upi-0210",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-03 UPI"
+  },
+  {
+    "source": "ph-0225",
+    "target": "upi-0211",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-03 UPI"
+  },
+  {
+    "source": "ph-0226",
+    "target": "upi-0212",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-03 UPI"
+  },
+  {
+    "source": "ph-0227",
+    "target": "upi-0213",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-03 UPI"
+  },
+  {
+    "source": "ph-0228",
+    "target": "upi-0214",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-03 UPI"
+  },
+  {
+    "source": "ph-0229",
+    "target": "upi-0215",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-03 UPI"
+  },
+  {
+    "source": "ph-0230",
+    "target": "upi-0216",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-03 UPI"
+  },
+  {
+    "source": "ph-0231",
+    "target": "upi-0217",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-03 UPI"
+  },
+  {
+    "source": "ph-0232",
+    "target": "upi-0218",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-03 UPI"
+  },
+  {
+    "source": "ph-0233",
+    "target": "upi-0219",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-03 UPI"
+  },
+  {
+    "source": "ph-0234",
+    "target": "upi-0220",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-03 UPI"
+  },
+  {
+    "source": "dom-0249",
+    "target": "ip-0279",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-04 server"
+  },
+  {
+    "source": "dom-0249",
+    "target": "ip-0280",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-04 IP block"
+  },
+  {
+    "source": "dom-0250",
+    "target": "ip-0280",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-04 server"
+  },
+  {
+    "source": "dom-0251",
+    "target": "ip-0281",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-04 server"
+  },
+  {
+    "source": "dom-0252",
+    "target": "ip-0282",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-04 server"
+  },
+  {
+    "source": "dom-0252",
+    "target": "ip-0283",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-04 IP block"
+  },
+  {
+    "source": "dom-0253",
+    "target": "ip-0283",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-04 server"
+  },
+  {
+    "source": "dom-0254",
+    "target": "ip-0284",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-04 server"
+  },
+  {
+    "source": "dom-0255",
+    "target": "ip-0285",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-04 server"
+  },
+  {
+    "source": "dom-0255",
+    "target": "ip-0286",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-04 IP block"
+  },
+  {
+    "source": "dom-0256",
+    "target": "ip-0286",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-04 server"
+  },
+  {
+    "source": "dom-0257",
+    "target": "ip-0279",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-04 server"
+  },
+  {
+    "source": "dom-0258",
+    "target": "ip-0280",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-04 server"
+  },
+  {
+    "source": "dom-0258",
+    "target": "ip-0281",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-04 IP block"
+  },
+  {
+    "source": "dom-0259",
+    "target": "ip-0281",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-04 server"
+  },
+  {
+    "source": "dom-0260",
+    "target": "ip-0282",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-04 server"
+  },
+  {
+    "source": "dom-0261",
+    "target": "ip-0283",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-04 server"
+  },
+  {
+    "source": "dom-0261",
+    "target": "ip-0284",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-04 IP block"
+  },
+  {
+    "source": "dom-0262",
+    "target": "ip-0284",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-04 server"
+  },
+  {
+    "source": "dom-0263",
+    "target": "ip-0285",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-04 server"
+  },
+  {
+    "source": "dom-0264",
+    "target": "ip-0286",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-04 server"
+  },
+  {
+    "source": "dom-0264",
+    "target": "ip-0279",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-04 IP block"
+  },
+  {
+    "source": "dom-0265",
+    "target": "ip-0279",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-04 server"
+  },
+  {
+    "source": "dom-0266",
+    "target": "ip-0280",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-04 server"
+  },
+  {
+    "source": "dom-0267",
+    "target": "ip-0281",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-04 server"
+  },
+  {
+    "source": "dom-0267",
+    "target": "ip-0282",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-04 IP block"
+  },
+  {
+    "source": "dom-0268",
+    "target": "ip-0282",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-04 server"
+  },
+  {
+    "source": "dom-0269",
+    "target": "ip-0283",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-04 server"
+  },
+  {
+    "source": "dom-0270",
+    "target": "ip-0284",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-04 server"
+  },
+  {
+    "source": "dom-0270",
+    "target": "ip-0285",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-04 IP block"
+  },
+  {
+    "source": "dom-0271",
+    "target": "ip-0285",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-04 server"
+  },
+  {
+    "source": "dom-0272",
+    "target": "ip-0286",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-04 server"
+  },
+  {
+    "source": "dom-0273",
+    "target": "ip-0279",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-04 server"
+  },
+  {
+    "source": "dom-0273",
+    "target": "ip-0280",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-04 IP block"
+  },
+  {
+    "source": "dom-0274",
+    "target": "ip-0280",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-04 server"
+  },
+  {
+    "source": "dom-0275",
+    "target": "ip-0281",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-04 server"
+  },
+  {
+    "source": "dom-0276",
+    "target": "ip-0282",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-04 server"
+  },
+  {
+    "source": "dom-0276",
+    "target": "ip-0283",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Secondary DNS failover record within CAMP-04 IP block"
+  },
+  {
+    "source": "dom-0277",
+    "target": "ip-0283",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-04 server"
+  },
+  {
+    "source": "dom-0278",
+    "target": "ip-0284",
+    "relation": "resolves_to",
+    "strength": "medium",
+    "evidence": "Passive DNS A-record observed resolving to dedicated CAMP-04 server"
+  },
+  {
+    "source": "dom-0249",
+    "target": "cert-0317",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-04)"
+  },
+  {
+    "source": "dom-0250",
+    "target": "cert-0318",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-04)"
+  },
+  {
+    "source": "dom-0251",
+    "target": "cert-0319",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-04)"
+  },
+  {
+    "source": "dom-0252",
+    "target": "cert-0320",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-04)"
+  },
+  {
+    "source": "dom-0253",
+    "target": "cert-0321",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-04)"
+  },
+  {
+    "source": "dom-0254",
+    "target": "cert-0322",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-04)"
+  },
+  {
+    "source": "dom-0255",
+    "target": "cert-0317",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-04)"
+  },
+  {
+    "source": "dom-0256",
+    "target": "cert-0318",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-04)"
+  },
+  {
+    "source": "dom-0257",
+    "target": "cert-0319",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-04)"
+  },
+  {
+    "source": "dom-0258",
+    "target": "cert-0320",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-04)"
+  },
+  {
+    "source": "dom-0259",
+    "target": "cert-0321",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-04)"
+  },
+  {
+    "source": "dom-0260",
+    "target": "cert-0322",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-04)"
+  },
+  {
+    "source": "dom-0261",
+    "target": "cert-0317",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-04)"
+  },
+  {
+    "source": "dom-0262",
+    "target": "cert-0318",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-04)"
+  },
+  {
+    "source": "dom-0263",
+    "target": "cert-0319",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-04)"
+  },
+  {
+    "source": "dom-0264",
+    "target": "cert-0320",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-04)"
+  },
+  {
+    "source": "dom-0265",
+    "target": "cert-0321",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-04)"
+  },
+  {
+    "source": "dom-0266",
+    "target": "cert-0322",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-04)"
+  },
+  {
+    "source": "dom-0267",
+    "target": "cert-0317",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-04)"
+  },
+  {
+    "source": "dom-0268",
+    "target": "cert-0318",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-04)"
+  },
+  {
+    "source": "dom-0269",
+    "target": "cert-0319",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-04)"
+  },
+  {
+    "source": "dom-0270",
+    "target": "cert-0320",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-04)"
+  },
+  {
+    "source": "dom-0271",
+    "target": "cert-0321",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-04)"
+  },
+  {
+    "source": "dom-0272",
+    "target": "cert-0322",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-04)"
+  },
+  {
+    "source": "dom-0273",
+    "target": "cert-0317",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-04)"
+  },
+  {
+    "source": "dom-0274",
+    "target": "cert-0318",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-04)"
+  },
+  {
+    "source": "dom-0275",
+    "target": "cert-0319",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-04)"
+  },
+  {
+    "source": "dom-0276",
+    "target": "cert-0320",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-04)"
+  },
+  {
+    "source": "dom-0277",
+    "target": "cert-0321",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-04)"
+  },
+  {
+    "source": "dom-0278",
+    "target": "cert-0322",
+    "relation": "served_cert",
+    "strength": "strong",
+    "evidence": "TLS handshake presented shared campaign certificate fingerprint (CAMP-04)"
+  },
+  {
+    "source": "dom-0249",
+    "target": "upi-0287",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for quickrupee.repay@fakeupi"
+  },
+  {
+    "source": "dom-0250",
+    "target": "upi-0288",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for loan.collect01@fakeupi"
+  },
+  {
+    "source": "dom-0251",
+    "target": "upi-0289",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for loan.collect02@fakeupi"
+  },
+  {
+    "source": "dom-0252",
+    "target": "upi-0290",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for loan.collect03@fakeupi"
+  },
+  {
+    "source": "dom-0253",
+    "target": "upi-0291",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for loan.collect04@fakeupi"
+  },
+  {
+    "source": "dom-0254",
+    "target": "upi-0292",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for loan.collect05@fakeupi"
+  },
+  {
+    "source": "dom-0255",
+    "target": "upi-0293",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for loan.collect06@fakeupi"
+  },
+  {
+    "source": "dom-0256",
+    "target": "upi-0294",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for loan.collect07@fakeupi"
+  },
+  {
+    "source": "dom-0257",
+    "target": "upi-0295",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for loan.collect08@fakeupi"
+  },
+  {
+    "source": "dom-0258",
+    "target": "upi-0296",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for loan.collect09@fakeupi"
+  },
+  {
+    "source": "dom-0259",
+    "target": "upi-0297",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for loan.collect10@fakeupi"
+  },
+  {
+    "source": "dom-0260",
+    "target": "upi-0298",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for loan.collect11@fakeupi"
+  },
+  {
+    "source": "dom-0261",
+    "target": "upi-0299",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for loan.collect12@fakeupi"
+  },
+  {
+    "source": "dom-0262",
+    "target": "upi-0300",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for loan.collect13@fakeupi"
+  },
+  {
+    "source": "dom-0263",
+    "target": "upi-0301",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for loan.collect14@fakeupi"
+  },
+  {
+    "source": "dom-0264",
+    "target": "upi-0287",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for quickrupee.repay@fakeupi"
+  },
+  {
+    "source": "dom-0265",
+    "target": "upi-0288",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for loan.collect01@fakeupi"
+  },
+  {
+    "source": "dom-0266",
+    "target": "upi-0289",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for loan.collect02@fakeupi"
+  },
+  {
+    "source": "dom-0267",
+    "target": "upi-0290",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for loan.collect03@fakeupi"
+  },
+  {
+    "source": "dom-0268",
+    "target": "upi-0291",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for loan.collect04@fakeupi"
+  },
+  {
+    "source": "dom-0269",
+    "target": "upi-0292",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for loan.collect05@fakeupi"
+  },
+  {
+    "source": "dom-0270",
+    "target": "upi-0293",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for loan.collect06@fakeupi"
+  },
+  {
+    "source": "dom-0271",
+    "target": "upi-0294",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for loan.collect07@fakeupi"
+  },
+  {
+    "source": "dom-0272",
+    "target": "upi-0295",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for loan.collect08@fakeupi"
+  },
+  {
+    "source": "dom-0273",
+    "target": "upi-0296",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for loan.collect09@fakeupi"
+  },
+  {
+    "source": "dom-0274",
+    "target": "upi-0297",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for loan.collect10@fakeupi"
+  },
+  {
+    "source": "dom-0275",
+    "target": "upi-0298",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for loan.collect11@fakeupi"
+  },
+  {
+    "source": "dom-0276",
+    "target": "upi-0299",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for loan.collect12@fakeupi"
+  },
+  {
+    "source": "dom-0277",
+    "target": "upi-0300",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for loan.collect13@fakeupi"
+  },
+  {
+    "source": "dom-0278",
+    "target": "upi-0301",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Checkout/payment page generates UPI intent for loan.collect14@fakeupi"
+  },
+  {
+    "source": "dom-0250",
+    "target": "upi-0287",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-04 payment API response"
+  },
+  {
+    "source": "dom-0252",
+    "target": "upi-0288",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-04 payment API response"
+  },
+  {
+    "source": "dom-0254",
+    "target": "upi-0289",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-04 payment API response"
+  },
+  {
+    "source": "dom-0256",
+    "target": "upi-0290",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-04 payment API response"
+  },
+  {
+    "source": "dom-0258",
+    "target": "upi-0291",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-04 payment API response"
+  },
+  {
+    "source": "dom-0260",
+    "target": "upi-0292",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-04 payment API response"
+  },
+  {
+    "source": "dom-0262",
+    "target": "upi-0293",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-04 payment API response"
+  },
+  {
+    "source": "dom-0264",
+    "target": "upi-0294",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-04 payment API response"
+  },
+  {
+    "source": "dom-0266",
+    "target": "upi-0295",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-04 payment API response"
+  },
+  {
+    "source": "dom-0268",
+    "target": "upi-0296",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-04 payment API response"
+  },
+  {
+    "source": "dom-0270",
+    "target": "upi-0297",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-04 payment API response"
+  },
+  {
+    "source": "dom-0272",
+    "target": "upi-0298",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-04 payment API response"
+  },
+  {
+    "source": "dom-0274",
+    "target": "upi-0299",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-04 payment API response"
+  },
+  {
+    "source": "dom-0276",
+    "target": "upi-0300",
+    "relation": "collects_via",
+    "strength": "strong",
+    "evidence": "Rotated mule UPI handle extracted from CAMP-04 payment API response"
+  },
+  {
+    "source": "dom-0249",
+    "target": "ph-0302",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-04 lure page"
+  },
+  {
+    "source": "dom-0264",
+    "target": "ph-0302",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-04 operator phone"
+  },
+  {
+    "source": "dom-0250",
+    "target": "ph-0303",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-04 lure page"
+  },
+  {
+    "source": "dom-0265",
+    "target": "ph-0303",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-04 operator phone"
+  },
+  {
+    "source": "dom-0251",
+    "target": "ph-0304",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-04 lure page"
+  },
+  {
+    "source": "dom-0266",
+    "target": "ph-0304",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-04 operator phone"
+  },
+  {
+    "source": "dom-0252",
+    "target": "ph-0305",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-04 lure page"
+  },
+  {
+    "source": "dom-0267",
+    "target": "ph-0305",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-04 operator phone"
+  },
+  {
+    "source": "dom-0253",
+    "target": "ph-0306",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-04 lure page"
+  },
+  {
+    "source": "dom-0268",
+    "target": "ph-0306",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-04 operator phone"
+  },
+  {
+    "source": "dom-0254",
+    "target": "ph-0307",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-04 lure page"
+  },
+  {
+    "source": "dom-0269",
+    "target": "ph-0307",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-04 operator phone"
+  },
+  {
+    "source": "dom-0255",
+    "target": "ph-0308",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-04 lure page"
+  },
+  {
+    "source": "dom-0270",
+    "target": "ph-0308",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-04 operator phone"
+  },
+  {
+    "source": "dom-0256",
+    "target": "ph-0309",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-04 lure page"
+  },
+  {
+    "source": "dom-0271",
+    "target": "ph-0309",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-04 operator phone"
+  },
+  {
+    "source": "dom-0257",
+    "target": "ph-0310",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-04 lure page"
+  },
+  {
+    "source": "dom-0272",
+    "target": "ph-0310",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-04 operator phone"
+  },
+  {
+    "source": "dom-0258",
+    "target": "ph-0311",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-04 lure page"
+  },
+  {
+    "source": "dom-0273",
+    "target": "ph-0311",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-04 operator phone"
+  },
+  {
+    "source": "dom-0259",
+    "target": "ph-0312",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-04 lure page"
+  },
+  {
+    "source": "dom-0274",
+    "target": "ph-0312",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-04 operator phone"
+  },
+  {
+    "source": "dom-0260",
+    "target": "ph-0313",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-04 lure page"
+  },
+  {
+    "source": "dom-0275",
+    "target": "ph-0313",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-04 operator phone"
+  },
+  {
+    "source": "dom-0261",
+    "target": "ph-0314",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-04 lure page"
+  },
+  {
+    "source": "dom-0276",
+    "target": "ph-0314",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-04 operator phone"
+  },
+  {
+    "source": "dom-0262",
+    "target": "ph-0315",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-04 lure page"
+  },
+  {
+    "source": "dom-0277",
+    "target": "ph-0315",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-04 operator phone"
+  },
+  {
+    "source": "dom-0263",
+    "target": "ph-0316",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Support/WhatsApp/Telegram contact embedded in CAMP-04 lure page"
+  },
+  {
+    "source": "dom-0278",
+    "target": "ph-0316",
+    "relation": "contacts_via",
+    "strength": "strong",
+    "evidence": "Secondary lure domain routes victims to same CAMP-04 operator phone"
+  },
+  {
+    "source": "dom-0249",
+    "target": "ana-0327",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-04 domains"
+  },
+  {
+    "source": "dom-0250",
+    "target": "ana-0328",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-04 domains"
+  },
+  {
+    "source": "dom-0251",
+    "target": "ana-0329",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-04 domains"
+  },
+  {
+    "source": "dom-0252",
+    "target": "ana-0330",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-04 domains"
+  },
+  {
+    "source": "dom-0253",
+    "target": "ana-0327",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-04 domains"
+  },
+  {
+    "source": "dom-0254",
+    "target": "ana-0328",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-04 domains"
+  },
+  {
+    "source": "dom-0255",
+    "target": "ana-0329",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-04 domains"
+  },
+  {
+    "source": "dom-0256",
+    "target": "ana-0330",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-04 domains"
+  },
+  {
+    "source": "dom-0257",
+    "target": "ana-0327",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-04 domains"
+  },
+  {
+    "source": "dom-0258",
+    "target": "ana-0328",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-04 domains"
+  },
+  {
+    "source": "dom-0259",
+    "target": "ana-0329",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-04 domains"
+  },
+  {
+    "source": "dom-0260",
+    "target": "ana-0330",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-04 domains"
+  },
+  {
+    "source": "dom-0261",
+    "target": "ana-0327",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-04 domains"
+  },
+  {
+    "source": "dom-0262",
+    "target": "ana-0328",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-04 domains"
+  },
+  {
+    "source": "dom-0263",
+    "target": "ana-0329",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-04 domains"
+  },
+  {
+    "source": "dom-0264",
+    "target": "ana-0330",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-04 domains"
+  },
+  {
+    "source": "dom-0265",
+    "target": "ana-0327",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-04 domains"
+  },
+  {
+    "source": "dom-0266",
+    "target": "ana-0328",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-04 domains"
+  },
+  {
+    "source": "dom-0267",
+    "target": "ana-0329",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-04 domains"
+  },
+  {
+    "source": "dom-0268",
+    "target": "ana-0330",
+    "relation": "uses_analytics",
+    "strength": "strong",
+    "evidence": "Exact analytics tracker tag found in HTML source of CAMP-04 domains"
+  },
+  {
+    "source": "dom-0249",
+    "target": "kit-0323",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-04 custom kit"
+  },
+  {
+    "source": "dom-0250",
+    "target": "kit-0324",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-04 custom kit"
+  },
+  {
+    "source": "dom-0251",
+    "target": "kit-0325",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-04 custom kit"
+  },
+  {
+    "source": "dom-0252",
+    "target": "kit-0326",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-04 custom kit"
+  },
+  {
+    "source": "dom-0253",
+    "target": "kit-0323",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-04 custom kit"
+  },
+  {
+    "source": "dom-0254",
+    "target": "kit-0324",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-04 custom kit"
+  },
+  {
+    "source": "dom-0255",
+    "target": "kit-0325",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-04 custom kit"
+  },
+  {
+    "source": "dom-0256",
+    "target": "kit-0326",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-04 custom kit"
+  },
+  {
+    "source": "dom-0257",
+    "target": "kit-0323",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-04 custom kit"
+  },
+  {
+    "source": "dom-0258",
+    "target": "kit-0324",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-04 custom kit"
+  },
+  {
+    "source": "dom-0259",
+    "target": "kit-0325",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-04 custom kit"
+  },
+  {
+    "source": "dom-0260",
+    "target": "kit-0326",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-04 custom kit"
+  },
+  {
+    "source": "dom-0261",
+    "target": "kit-0323",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-04 custom kit"
+  },
+  {
+    "source": "dom-0262",
+    "target": "kit-0324",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-04 custom kit"
+  },
+  {
+    "source": "dom-0263",
+    "target": "kit-0325",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-04 custom kit"
+  },
+  {
+    "source": "dom-0264",
+    "target": "kit-0326",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-04 custom kit"
+  },
+  {
+    "source": "dom-0265",
+    "target": "kit-0323",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-04 custom kit"
+  },
+  {
+    "source": "dom-0266",
+    "target": "kit-0324",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-04 custom kit"
+  },
+  {
+    "source": "dom-0267",
+    "target": "kit-0325",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-04 custom kit"
+  },
+  {
+    "source": "dom-0268",
+    "target": "kit-0326",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "DOM structure and JS/APK payload hash matches CAMP-04 custom kit"
+  },
+  {
+    "source": "dom-0249",
+    "target": "dom-0250",
+    "relation": "redirects_to",
+    "strength": "strong",
+    "evidence": "HTTP 302 / JS redirect chain linking CAMP-04 SMS lure to payment/APK portal"
+  },
+  {
+    "source": "dom-0253",
+    "target": "dom-0254",
+    "relation": "redirects_to",
+    "strength": "strong",
+    "evidence": "HTTP 302 / JS redirect chain linking CAMP-04 SMS lure to payment/APK portal"
+  },
+  {
+    "source": "dom-0257",
+    "target": "dom-0258",
+    "relation": "redirects_to",
+    "strength": "strong",
+    "evidence": "HTTP 302 / JS redirect chain linking CAMP-04 SMS lure to payment/APK portal"
+  },
+  {
+    "source": "dom-0261",
+    "target": "dom-0262",
+    "relation": "redirects_to",
+    "strength": "strong",
+    "evidence": "HTTP 302 / JS redirect chain linking CAMP-04 SMS lure to payment/APK portal"
+  },
+  {
+    "source": "dom-0265",
+    "target": "dom-0266",
+    "relation": "redirects_to",
+    "strength": "strong",
+    "evidence": "HTTP 302 / JS redirect chain linking CAMP-04 SMS lure to payment/APK portal"
+  },
+  {
+    "source": "dom-0269",
+    "target": "dom-0270",
+    "relation": "redirects_to",
+    "strength": "strong",
+    "evidence": "HTTP 302 / JS redirect chain linking CAMP-04 SMS lure to payment/APK portal"
+  },
+  {
+    "source": "dom-0273",
+    "target": "dom-0274",
+    "relation": "redirects_to",
+    "strength": "strong",
+    "evidence": "HTTP 302 / JS redirect chain linking CAMP-04 SMS lure to payment/APK portal"
+  },
+  {
+    "source": "dom-0277",
+    "target": "dom-0278",
+    "relation": "redirects_to",
+    "strength": "strong",
+    "evidence": "HTTP 302 / JS redirect chain linking CAMP-04 SMS lure to payment/APK portal"
+  },
+  {
+    "source": "ph-0302",
+    "target": "upi-0287",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-04 UPI"
+  },
+  {
+    "source": "ph-0303",
+    "target": "upi-0288",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-04 UPI"
+  },
+  {
+    "source": "ph-0304",
+    "target": "upi-0289",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-04 UPI"
+  },
+  {
+    "source": "ph-0305",
+    "target": "upi-0290",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-04 UPI"
+  },
+  {
+    "source": "ph-0306",
+    "target": "upi-0291",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-04 UPI"
+  },
+  {
+    "source": "ph-0307",
+    "target": "upi-0292",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-04 UPI"
+  },
+  {
+    "source": "ph-0308",
+    "target": "upi-0293",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-04 UPI"
+  },
+  {
+    "source": "ph-0309",
+    "target": "upi-0294",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-04 UPI"
+  },
+  {
+    "source": "ph-0310",
+    "target": "upi-0295",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-04 UPI"
+  },
+  {
+    "source": "ph-0311",
+    "target": "upi-0296",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-04 UPI"
+  },
+  {
+    "source": "ph-0312",
+    "target": "upi-0297",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-04 UPI"
+  },
+  {
+    "source": "ph-0313",
+    "target": "upi-0298",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-04 UPI"
+  },
+  {
+    "source": "ph-0314",
+    "target": "upi-0299",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-04 UPI"
+  },
+  {
+    "source": "ph-0315",
+    "target": "upi-0300",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-04 UPI"
+  },
+  {
+    "source": "ph-0316",
+    "target": "upi-0301",
+    "relation": "demands_payment_via",
+    "strength": "strong",
+    "evidence": "Victim chat logs show operator phone instructing payment to CAMP-04 UPI"
+  },
+  {
+    "source": "dom-0332",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0333",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0334",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0335",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0336",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0337",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0338",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0339",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0340",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0341",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0342",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0343",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0344",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0345",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0346",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0347",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0348",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0349",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0350",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0351",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0352",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0353",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0354",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0355",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0356",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0357",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0358",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0359",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0360",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0361",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0362",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0363",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0364",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0365",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0366",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0367",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0368",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0369",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0370",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0371",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0372",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0373",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0374",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0375",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0376",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Shared reverse-proxy / multi-tenant CDN IP (192.0.2.10) hosting legitimate sites"
+  },
+  {
+    "source": "dom-0001",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Domain proxied behind shared CDN IP 192.0.2.10 alongside unrelated benign sites"
+  },
+  {
+    "source": "dom-0002",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Domain proxied behind shared CDN IP 192.0.2.10 alongside unrelated benign sites"
+  },
+  {
+    "source": "dom-0003",
+    "target": "ip-0331",
+    "relation": "hosted_on",
+    "strength": "weak",
+    "evidence": "Domain proxied behind shared CDN IP 192.0.2.10 alongside unrelated benign sites"
+  },
+  {
+    "source": "dom-0083",
+    "target": "kit-0377",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "Off-the-shelf commodity phishing kit template reused across unrelated gangs"
+  },
+  {
+    "source": "dom-0084",
+    "target": "kit-0377",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "Off-the-shelf commodity phishing kit template reused across unrelated gangs"
+  },
+  {
+    "source": "dom-0085",
+    "target": "kit-0377",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "Off-the-shelf commodity phishing kit template reused across unrelated gangs"
+  },
+  {
+    "source": "dom-0086",
+    "target": "kit-0377",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "Off-the-shelf commodity phishing kit template reused across unrelated gangs"
+  },
+  {
+    "source": "dom-0165",
+    "target": "kit-0377",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "Off-the-shelf commodity phishing kit template reused across unrelated gangs"
+  },
+  {
+    "source": "dom-0166",
+    "target": "kit-0377",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "Off-the-shelf commodity phishing kit template reused across unrelated gangs"
+  },
+  {
+    "source": "dom-0167",
+    "target": "kit-0377",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "Off-the-shelf commodity phishing kit template reused across unrelated gangs"
+  },
+  {
+    "source": "dom-0168",
+    "target": "kit-0377",
+    "relation": "uses_kit",
+    "strength": "medium",
+    "evidence": "Off-the-shelf commodity phishing kit template reused across unrelated gangs"
+  }
+]
