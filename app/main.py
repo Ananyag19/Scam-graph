@@ -59,13 +59,13 @@ NODE_TYPE_COLORS: dict[str, str] = {
 DEFAULT_DATA_DIR = _ROOT_DIR / "data"
 
 SAMPLE_FAKE_SEBI_FORWARD = (
-    "EXCLUSIVE SEBI REGISTERED IPO DESK!\n"
-    "Zerodha VIP Institutional Allotment is now open (SEBI Reg: INZ000999999).\n"
-    "Guaranteed 45% listing gains! Register on https://zerodha-ipo-vip.xyz and pay "
-    "booking margin via UPI: zerodha.ipo@ybl or call +91 9876543210."
+    "EXCLUSIVE SEBI REGISTERED ADVISORY DESK!\n"
+    "Zenith Capital Advisory Ltd VIP PMS Desk is now open (SEBI Reg: INA000888888).\n"
+    "Guaranteed 45% returns! Register on https://zenith-vip-tips.example and pay "
+    "joining fee via UPI: zenith.vip@fakeupi or call +91-9000010001."
 )
 
-SAMPLE_SAME_NAME_FIRM = "Apex Capital"
+SAMPLE_SAME_NAME_FIRM = "Noida Logistics Solutions Pvt Ltd"
 
 _DEMO_CASE_PAYLOAD: dict[str, Any] = {
     "name": "Demo Cluster — Deceptive IPO Allotment Portal",
@@ -176,7 +176,9 @@ def _invoke_with_flexible_args(func: Any, candidate_kwargs: dict[str, Any], posi
         return func(*positional_fallback, **candidate_kwargs)
 
     filtered = {k: v for k, v in candidate_kwargs.items() if k in params}
-    return func(*positional_fallback, **filtered)
+    if filtered:
+        return func(**filtered)
+    return func(*positional_fallback)
 
 
 def _normalize_pivot_output(raw: Any, seed_text: str, all_nodes: list[dict[str, Any]], all_edges: list[dict[str, Any]]) -> dict[str, Any]:
@@ -195,19 +197,34 @@ def _normalize_pivot_output(raw: Any, seed_text: str, all_nodes: list[dict[str, 
     return {"seed": seed_text, "connected_indicators": [], "edges": []}
 
 
-def _render_pyvis_graph(pivot_data: dict[str, Any], seed_text: str) -> None:
-    if Network is None:
-        st.info("PyVis is not installed in this environment (`pip install pyvis`). Showing table view only.")
-        return
+def _extract_pivot_nodes(pivot_data: dict[str, Any], include_seed: bool = False) -> list[dict[str, Any]]:
+    nodes: list[dict[str, Any]] = []
+    if include_seed and isinstance(pivot_data.get("matched_node"), dict):
+        seed_node = dict(pivot_data["matched_node"])
+        seed_node.setdefault("confidence", 1.0)
+        seed_node.setdefault("hop_distance", 0)
+        seed_node.setdefault("reason", "Seed indicator initiating traversal.")
+        nodes.append(seed_node)
 
-    indicators = (
-        pivot_data.get("connected_indicators")
+    raw = (
+        pivot_data.get("connected_nodes")
+        or pivot_data.get("connected_indicators")
         or pivot_data.get("indicators")
         or pivot_data.get("nodes")
         or pivot_data.get("results")
         or []
     )
-    edges = pivot_data.get("edges") or []
+    nodes.extend(item for item in raw if isinstance(item, dict))
+    return nodes
+
+
+def _render_pyvis_graph(pivot_data: dict[str, Any], seed_text: str) -> None:
+    if Network is None:
+        st.info("PyVis is not installed in this environment (`pip install pyvis`). Showing table view only.")
+        return
+
+    indicators = _extract_pivot_nodes(pivot_data, include_seed=True)
+    edges = pivot_data.get("connected_edges") or pivot_data.get("edges") or []
 
     if not indicators and not edges:
         st.info("No graph nodes or edges returned for this seed yet.")
@@ -291,12 +308,7 @@ def _render_narrator(pivot_data: dict[str, Any]) -> None:
                 st.markdown(f"**Hop {hop} [{badge}]** `{node_label}` — {why}")
         return
 
-    indicators = (
-        pivot_data.get("connected_indicators")
-        or pivot_data.get("indicators")
-        or pivot_data.get("nodes")
-        or []
-    )
+    indicators = _extract_pivot_nodes(pivot_data, include_seed=False)
     pruned = pivot_data.get("pruned") or pivot_data.get("pruned_nodes") or []
 
     if not indicators and not pruned:
@@ -304,13 +316,17 @@ def _render_narrator(pivot_data: dict[str, Any]) -> None:
         return
 
     for idx, ind in enumerate(indicators, start=1):
-        if not isinstance(ind, dict):
-            continue
-        hop = ind.get("hop", 1)
+        hop = ind.get("hop_distance", ind.get("hop", 1))
         val = ind.get("value") or ind.get("id") or "indicator"
         conf = ind.get("confidence", ind.get("score", "N/A"))
         reason = ind.get("reason") or ind.get("evidence") or "Correlated via graph edge strength."
-        st.markdown(f"**Step {idx} (Hop {hop} — TRUSTED):** `{val}` (confidence: `{conf}`) — {reason}")
+        is_stopped = (
+            "traversal stopped here" in str(reason).lower()
+            or str(reason).upper().startswith("WARNING:")
+            or (isinstance(conf, (int, float)) and conf < 0.7)
+        )
+        status_label = "CONTEXTUAL / STOPPED" if is_stopped else "TRUSTED"
+        st.markdown(f"**Step {idx} (Hop {hop} — {status_label}):** `{val}` (confidence: `{conf}`) — {reason}")
 
     for p_item in pruned:
         if isinstance(p_item, dict):
@@ -440,13 +456,15 @@ def _render_tab1_pivot(merged_nodes: list[dict[str, Any]], merged_edges: list[di
     if not pivot_data:
         return
 
-    indicators = (
-        pivot_data.get("connected_indicators")
-        or pivot_data.get("indicators")
-        or pivot_data.get("nodes")
-        or pivot_data.get("results")
-        or []
-    )
+    indicators = _extract_pivot_nodes(pivot_data, include_seed=False)
+    summary_stats = pivot_data.get("summary_stats")
+    if isinstance(summary_stats, dict) and summary_stats.get("found"):
+        s1, s2, s3, s4 = st.columns(4)
+        s1.metric("Connected Nodes", summary_stats.get("total_connected_nodes", len(indicators)))
+        s2.metric("Connected Edges", summary_stats.get("total_connected_edges", 0))
+        s3.metric("Strong Nodes", summary_stats.get("strong_nodes", 0))
+        s4.metric("Max Hop Distance", summary_stats.get("max_hop_distance", 0))
+
     st.subheader("Connected Indicators")
     if indicators:
         st.dataframe(indicators, use_container_width=True)
@@ -468,8 +486,9 @@ def _render_tab2_campaigns(merged_nodes: list[dict[str, Any]], merged_edges: lis
         )
         return
 
-    answer_key_path = runtime_data_dir / "answer_key.json"
-    answer_key = _safe_read_json(answer_key_path, dict)
+    answer_key_file = Path(runtime_data_dir) / "answer_key.json"
+    answer_key_path = str(answer_key_file)
+    has_answer_key = bool(_safe_read_json(answer_key_file, dict))
 
     if st.button("Unmask Campaigns & Evaluate", type="primary") or "last_campaigns" not in st.session_state:
         try:
@@ -492,20 +511,18 @@ def _render_tab2_campaigns(merged_nodes: list[dict[str, Any]], merged_edges: lis
         )
         st.session_state["last_campaigns"] = campaigns_list
 
-        if answer_key:
+        if has_answer_key:
             try:
                 metrics = _invoke_with_flexible_args(
                     evaluate_bcubed,
                     {
-                        "predicted": raw_campaigns,
-                        "campaigns": campaigns_list,
-                        "answer_key": answer_key,
-                        "data_dir": str(runtime_data_dir),
+                        "predicted_clusters": campaigns_list,
+                        "answer_key_path": answer_key_path,
                     },
-                    positional_fallback=(raw_campaigns, answer_key),
+                    positional_fallback=(campaigns_list, answer_key_path),
                 )
             except TypeError:
-                metrics = evaluate_bcubed(raw_campaigns, answer_key)
+                metrics = evaluate_bcubed(campaigns_list, answer_key_path)
             except (ValueError, KeyError, RuntimeError, OSError) as exc:
                 st.warning(f"Could not compute B-cubed metrics: {exc}")
                 metrics = None
@@ -520,7 +537,7 @@ def _render_tab2_campaigns(merged_nodes: list[dict[str, Any]], merged_edges: lis
         c1.metric("B-Cubed Precision", f"{float(metrics.get('precision', 0.0)):.3f}")
         c2.metric("B-Cubed Recall", f"{float(metrics.get('recall', 0.0)):.3f}")
         c3.metric("B-Cubed F1", f"{float(metrics.get('f1', 0.0)):.3f}")
-    elif not answer_key:
+    elif not has_answer_key:
         st.info("`data/answer_key.json` not present yet; B-cubed Precision / Recall / F1 evaluation skipped.")
 
     campaigns = st.session_state.get("last_campaigns", [])
@@ -533,16 +550,20 @@ def _render_tab2_campaigns(merged_nodes: list[dict[str, Any]], merged_edges: lis
         if not isinstance(camp, dict):
             continue
         title = camp.get("name") or camp.get("campaign_name") or camp.get("campaign_id") or f"Campaign {idx}"
-        scam_type = camp.get("scam_type") or "Unspecified"
+        scam_type = camp.get("scam_type") or camp.get("inferred_scam_theme") or "Unspecified"
         inds = camp.get("indicators") or camp.get("nodes") or camp.get("members") or []
         with st.expander(f"{title} — {scam_type} ({len(inds)} indicators)", expanded=(idx == 1)):
-            counts: dict[str, int] = {}
-            for ind in inds:
-                if isinstance(ind, dict):
-                    t = str(ind.get("type") or "unknown")
-                    counts[t] = counts.get(t, 0) + 1
+            counts = camp.get("indicator_counts_by_type") or {}
+            if not counts:
+                counts = {}
+                for ind in inds:
+                    if isinstance(ind, dict):
+                        t = str(ind.get("type") or "unknown")
+                        counts[t] = counts.get(t, 0) + 1
             if counts:
                 st.write("Indicator Breakdown:", counts)
+            if camp.get("timeline_start") or camp.get("timeline_end"):
+                st.caption(f"Timeline: {camp.get('timeline_start', '?')} to {camp.get('timeline_end', '?')}")
             st.dataframe(inds, use_container_width=True)
 
 
@@ -556,8 +577,10 @@ def _render_tab3_case_file() -> None:
 
     for idx, camp in enumerate(st.session_state.get("last_campaigns", []), start=1):
         if isinstance(camp, dict):
-            c_name = camp.get("name") or camp.get("campaign_id") or f"Campaign {idx}"
-            options[f"Tab 2 Campaign: {c_name}"] = camp
+            c_id = camp.get("name") or camp.get("campaign_id") or f"Campaign {idx}"
+            c_theme = camp.get("scam_type") or camp.get("inferred_scam_theme") or ""
+            label = f"Tab 2 Campaign: {c_id} ({c_theme})" if c_theme else f"Tab 2 Campaign: {c_id}"
+            options[label] = camp
 
     options["Demo Case Payload (Fallback Sample)"] = _DEMO_CASE_PAYLOAD
 

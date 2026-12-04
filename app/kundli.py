@@ -232,7 +232,7 @@ _BARE_DOMAIN_RE = re.compile(
     r"(?<![@\w.-])((?:[a-zA-Z0-9-]+\.)+"
     r"(?:com|in|co\.in|org|net|io|ai|app|xyz|info|biz|finance|capital|invest|trade|"
     r"vip|top|online|site|club|shop|store|pro|live|me|us|uk|gov\.in|nic\.in|org\.in|"
-    r"ac\.in|co|ltd|exchange|tech|cloud|money|fund|wealth))\b",
+    r"ac\.in|co|ltd|exchange|tech|cloud|money|fund|wealth|example))\b",
     re.IGNORECASE,
 )
 _EMAIL_RE = re.compile(
@@ -614,10 +614,24 @@ def _match_scam_nodes(
     sanitized_text: str,
     entities: dict[str, list[str]],
     nodes: list[dict[str, Any]],
+    businesses: list[dict[str, Any]] | None = None,
 ) -> list[dict[str, Any]]:
     """Cross-check extracted indicators against data/nodes.json."""
     if not nodes:
         return []
+
+    official_domains = {
+        _normalize_domain(b.get("official_domain"))
+        for b in (businesses or [])
+        if b.get("status") == "Active" and b.get("official_domain")
+    }
+    official_domains.discard("")
+    official_upis = {
+        _normalize_upi(b.get("official_upi"))
+        for b in (businesses or [])
+        if b.get("status") == "Active" and b.get("official_upi")
+    }
+    official_upis.discard("")
 
     extracted_domains = set(entities["domains"])
     extracted_upis = set(entities["upi_ids"])
@@ -638,9 +652,13 @@ def _match_scam_nodes(
         hit = False
         if n_type == "domain":
             nd = _normalize_domain(n_val)
+            if nd in official_domains:
+                continue
             hit = bool(nd and any(d == nd or d.endswith("." + nd) for d in extracted_domains))
         elif n_type == "upi":
             nu = _normalize_upi(n_val)
+            if nu in official_upis:
+                continue
             hit = bool(nu and nu in extracted_upis)
         elif n_type == "phone":
             np_canon = _canonical_phone(n_val)
@@ -703,7 +721,9 @@ def verify_business(query_text: str, data_dir: str = "data") -> dict[str, Any]:
     sanitized_text, injection_detected, injection_flags = _sanitize_query_text(query_text)
     entities = _extract_entities(sanitized_text, businesses, nodes)
     matched_businesses, match_basis = _match_businesses(sanitized_text, entities, businesses)
-    matched_scam_nodes = _match_scam_nodes(sanitized_text, entities, nodes) if nodes_loaded else []
+    matched_scam_nodes = (
+        _match_scam_nodes(sanitized_text, entities, nodes, businesses) if nodes_loaded else []
+    )
 
     # Determine whether query contained a business identity lookup attempt
     has_business_query = bool(

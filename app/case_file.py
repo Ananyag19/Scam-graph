@@ -70,7 +70,11 @@ def _normalize_confidence(raw_conf: Any) -> tuple[float, str]:
 
 def _extract_indicators_and_edges(data: dict[str, Any]) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
     """Normalize indicators and edges from either Part A (pivot) or Part B (campaign) payloads."""
-    raw_edges = data.get("edges") if isinstance(data.get("edges"), list) else []
+    raw_edges = (
+        data.get("connected_edges")
+        if isinstance(data.get("connected_edges"), list)
+        else (data.get("edges") if isinstance(data.get("edges"), list) else [])
+    )
     edges = [e for e in raw_edges if isinstance(e, dict)]
 
     # Edge evidence lookup by node id
@@ -87,11 +91,18 @@ def _extract_indicators_and_edges(data: dict[str, Any]) -> tuple[list[dict[str, 
         if tgt:
             edge_reasons.setdefault(tgt, []).append(desc)
 
-    raw_nodes = None
-    for key in ("connected_indicators", "indicators", "nodes", "results", "members"):
+    raw_nodes: list[dict[str, Any]] = []
+    matched_seed = data.get("matched_node")
+    if isinstance(matched_seed, dict):
+        seed_entry = dict(matched_seed)
+        seed_entry.setdefault("confidence", 1.0)
+        seed_entry.setdefault("reason", "Seed indicator initiating investigation.")
+        raw_nodes.append(seed_entry)
+
+    for key in ("connected_nodes", "connected_indicators", "indicators", "nodes", "results", "members"):
         val = data.get(key)
         if isinstance(val, list) and val:
-            raw_nodes = val
+            raw_nodes.extend(v for v in val if isinstance(v, dict))
             break
 
     indicators: list[dict[str, Any]] = []
@@ -449,17 +460,28 @@ def generate_case_file(pivot_or_campaign_data: dict[str, Any]) -> tuple[str, byt
     else:
         seed_label = ""
 
+    default_camp_label = (
+        f"{data['campaign_id']}: {data['inferred_scam_theme']}"
+        if data.get("campaign_id") and data.get("inferred_scam_theme")
+        else ""
+    )
     subject = _scrub_prohibited_word(
         str(
             data.get("name")
             or data.get("campaign_name")
+            or default_camp_label
             or seed_label
             or data.get("campaign_id")
             or "Unlabeled Infrastructure Cluster"
         )
     )
     scam_type = _scrub_prohibited_word(
-        str(data.get("scam_type") or data.get("type") or "Financial Impersonation / Cyber Solicitation")
+        str(
+            data.get("scam_type")
+            or data.get("inferred_scam_theme")
+            or data.get("type")
+            or "Financial Impersonation / Cyber Solicitation"
+        )
     )
 
     indicators, edges = _extract_indicators_and_edges(data)
