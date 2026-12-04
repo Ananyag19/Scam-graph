@@ -349,6 +349,7 @@ def _render_pdf_bytes(case_payload: dict[str, Any]) -> bytes:
     pdf.ln(3)
 
     def section_heading(title: str) -> None:
+        pdf.set_x(pdf.l_margin)
         pdf.set_font("Helvetica", "B", 12)
         pdf.set_fill_color(235, 240, 248)
         pdf.cell(0, 8, _pdf_safe(title), fill=True, new_x="LMARGIN", new_y="NEXT")
@@ -356,19 +357,22 @@ def _render_pdf_bytes(case_payload: dict[str, Any]) -> bytes:
 
     # (a) Executive Summary
     section_heading("1. Executive Summary (Plain Language)")
+    pdf.set_x(pdf.l_margin)
     pdf.set_font("Helvetica", "", 10)
-    pdf.multi_cell(0, 5.5, _pdf_safe(case_payload["executive_summary"]))
+    pdf.multi_cell(0, 5.5, _pdf_safe(case_payload["executive_summary"]), new_x="LMARGIN", new_y="NEXT")
     pdf.ln(3)
 
     # (b) Connected Indicators Table
     section_heading("2. Connected Indicators & Evidence")
     indicators = case_payload["connected_indicators"]
     if not indicators:
+        pdf.set_x(pdf.l_margin)
         pdf.set_font("Helvetica", "I", 9)
         pdf.cell(0, 6, "No connected indicators supplied.", new_x="LMARGIN", new_y="NEXT")
     else:
         col_widths = [24, 54, 22, 80]  # sum = 180mm (A4 usable width ~ 190mm)
         headers = ["Type", "Indicator Value", "Conf.", "Evidence / Reason"]
+        pdf.set_x(pdf.l_margin)
         pdf.set_font("Helvetica", "B", 9)
         for w, h in zip(col_widths, headers, strict=True):
             pdf.cell(w, 7, _pdf_safe(h), border=1)
@@ -383,16 +387,18 @@ def _render_pdf_bytes(case_payload: dict[str, Any]) -> bytes:
                 _pdf_safe(ind["reason"]),
             ]
             # Render wrapped row cleanly using line height estimation
+            pdf.set_x(pdf.l_margin)
             x_start = pdf.get_x()
             y_start = pdf.get_y()
             line_counts = []
             for w, txt in zip(col_widths, row_vals, strict=True):
-                lines = pdf.multi_cell(w, 4.5, txt, dry_run=True, output="LINES")
+                lines = pdf.multi_cell(w - 2, 4.5, txt, dry_run=True, output="LINES")
                 line_counts.append(max(1, len(lines)))
             row_h = max(line_counts) * 4.5 + 2
 
             if y_start + row_h > pdf.h - pdf.b_margin:
                 pdf.add_page()
+                pdf.set_x(pdf.l_margin)
                 y_start = pdf.get_y()
                 x_start = pdf.get_x()
 
@@ -400,7 +406,7 @@ def _render_pdf_bytes(case_payload: dict[str, Any]) -> bytes:
             for w, txt in zip(col_widths, row_vals, strict=True):
                 pdf.rect(curr_x, y_start, w, row_h)
                 pdf.set_xy(curr_x + 1, y_start + 1)
-                pdf.multi_cell(w - 2, 4.5, txt)
+                pdf.multi_cell(w - 2, 4.5, txt, new_x="LMARGIN", new_y="NEXT")
                 curr_x += w
             pdf.set_xy(x_start, y_start + row_h)
     pdf.ln(4)
@@ -409,35 +415,42 @@ def _render_pdf_bytes(case_payload: dict[str, Any]) -> bytes:
     section_heading("3. Chronological Timeline (Sorted by First Seen)")
     timeline = case_payload["chronological_timeline"]
     if not timeline:
+        pdf.set_x(pdf.l_margin)
         pdf.set_font("Helvetica", "I", 9)
         pdf.cell(0, 6, "No timeline entries available.", new_x="LMARGIN", new_y="NEXT")
     else:
         pdf.set_font("Helvetica", "", 9)
         for item in timeline:
             line = f"[{item['first_seen']}] ({item['type'].upper()}, Conf: {item['confidence']}) {item['event']}"
-            pdf.multi_cell(0, 5, _pdf_safe(f"- {line}"))
+            pdf.set_x(pdf.l_margin)
+            pdf.multi_cell(0, 5, _pdf_safe(f"- {line}"), new_x="LMARGIN", new_y="NEXT")
     pdf.ln(3)
 
     # (d) Actionable Next Steps by Agency
     section_heading("4. Actionable Next Steps by Agency")
     for agency, steps in case_payload["actionable_next_steps"].items():
+        pdf.set_x(pdf.l_margin)
         pdf.set_font("Helvetica", "B", 10)
         pdf.cell(0, 6, _pdf_safe(agency), new_x="LMARGIN", new_y="NEXT")
         pdf.set_font("Helvetica", "", 9)
         for step in steps:
-            pdf.multi_cell(0, 5, _pdf_safe(f"  * {step}"))
+            pdf.set_x(pdf.l_margin)
+            pdf.multi_cell(0, 5, _pdf_safe(f"  * {step}"), new_x="LMARGIN", new_y="NEXT")
         pdf.ln(1)
     pdf.ln(2)
 
     # (e) Pre-drafted Takedown Emails
     section_heading("5. Pre-Drafted Takedown & Freeze Request Emails (.example)")
     for email in case_payload["takedown_emails"]:
+        pdf.set_x(pdf.l_margin)
         pdf.set_font("Helvetica", "B", 9.5)
-        pdf.multi_cell(0, 5.5, _pdf_safe(f"[{email['agency']}] To: {email['to']}"))
+        pdf.multi_cell(0, 5.5, _pdf_safe(f"[{email['agency']}] To: {email['to']}"), new_x="LMARGIN", new_y="NEXT")
+        pdf.set_x(pdf.l_margin)
         pdf.set_font("Helvetica", "B", 9)
-        pdf.multi_cell(0, 5, _pdf_safe(f"Subject: {email['subject']}"))
+        pdf.multi_cell(0, 5, _pdf_safe(f"Subject: {email['subject']}"), new_x="LMARGIN", new_y="NEXT")
+        pdf.set_x(pdf.l_margin)
         pdf.set_font("Helvetica", "", 8.5)
-        pdf.multi_cell(0, 4.5, _pdf_safe(email["body"]))
+        pdf.multi_cell(0, 4.5, _pdf_safe(email["body"]), new_x="LMARGIN", new_y="NEXT")
         pdf.ln(3)
 
     return bytes(pdf.output())
